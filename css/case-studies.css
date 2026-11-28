@@ -32,6 +32,7 @@
     text-underline-offset: 0.2em;
 }
 
+.concept-rankability { --concept-bg: #e9e9ce; --concept-ink: #193e33; }
 .concept-morrowdesk { --concept-bg: #e8e0f3; --concept-ink: #27203a; }
 .concept-vesper-index { --concept-bg: #e2edcf; --concept-ink: #202c1a; }
 .concept-signal-orchard { --concept-bg: #fae5d0; --concept-ink: #33212e; }
