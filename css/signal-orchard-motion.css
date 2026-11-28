@@ -1,0 +1,346 @@
+.orchard-motion {
+    --orchard-accent: #ffbf8c;
+    --orchard-plum: #38293d;
+    --orchard-ease: cubic-bezier(0.2, 0.75, 0.2, 1);
+    margin-top: clamp(1.5rem, 4vw, 3rem);
+    scroll-margin-top: 6rem;
+}
+
+.orchard-stage {
+    padding: clamp(1rem, 4vw, 2.5rem);
+    border: 1px solid #503d53;
+    border-radius: var(--radius-lg);
+    color: #fff7f1;
+    background:
+        radial-gradient(circle at 84% 9%, #503349 0, transparent 42%),
+        #231b29;
+}
+
+.orchard-stage-handoff {
+    background:
+        radial-gradient(circle at 18% 90%, #514052 0, transparent 48%),
+        #241b2a;
+}
+
+.orchard-stage-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .35rem 1rem;
+    padding-bottom: 1rem;
+    margin-bottom: clamp(1rem, 3vw, 1.75rem);
+    border-bottom: 1px solid #68556c;
+}
+
+.orchard-stage-header strong {
+    font-size: clamp(1.2rem, 2.8vw, 1.65rem);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.orchard-stage-header > span {
+    color: #eac9db;
+    font-size: .9rem;
+    font-weight: 600;
+}
+
+.orchard-route-flow,
+.orchard-handoff-flow {
+    display: grid;
+    align-items: stretch;
+}
+
+.orchard-route-flow {
+    grid-template-columns: minmax(0, 1fr) clamp(1rem, 4vw, 3.5rem) minmax(0, 1fr)
+        clamp(1rem, 4vw, 3.5rem) minmax(0, 1fr);
+}
+
+.orchard-handoff-flow {
+    grid-template-columns: minmax(0, 1fr) clamp(1.5rem, 6vw, 5rem) minmax(0, 1fr);
+    max-width: 60rem;
+    margin-inline: auto;
+}
+
+.orchard-node,
+.orchard-thread {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .65rem;
+    padding: clamp(.85rem, 2.6vw, 1.5rem);
+    border: 1px solid #e1d4de;
+    border-radius: .85rem;
+    background: #fff8f3;
+    color: #271f2c;
+}
+
+.orchard-node-highlight {
+    border-color: #d48b5a;
+    background: #ffe5d0;
+}
+
+.orchard-node-label {
+    color: #6b5366;
+    font-size: .875rem;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.orchard-node > strong {
+    font-size: clamp(1rem, 2vw, 1.35rem);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.orchard-chip {
+    display: inline-flex;
+    align-items: center;
+    max-width: 100%;
+    padding: .27rem .65rem;
+    border-radius: .65rem;
+    background: #f0e9ed;
+    color: #463344;
+    font-size: .875rem;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.orchard-chip-plum {
+    background: #eae1f2;
+    color: #59436e;
+}
+
+.orchard-chip-peach {
+    background: #ffd2ac;
+    color: #5b301e;
+}
+
+.orchard-connector {
+    position: relative;
+    align-self: center;
+    height: 2px;
+    background: #70566e;
+}
+
+.orchard-connector::before {
+    position: absolute;
+    inset: 0;
+    border-radius: 999px;
+    background: var(--orchard-accent);
+    content: "";
+    transform-origin: left center;
+}
+
+.orchard-connector::after {
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    width: .5rem;
+    height: .5rem;
+    border-radius: 50%;
+    background: var(--orchard-accent);
+    content: "";
+    transform: translate(-50%, -50%);
+}
+
+.orchard-alternate {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .35rem .7rem;
+    align-items: center;
+    margin-top: 1.1rem;
+    color: #e6cdda;
+    font-size: .875rem;
+}
+
+.orchard-alternate > :first-child {
+    padding: .2rem .6rem;
+    border: 1px solid #856981;
+    border-radius: .65rem;
+    font-weight: 600;
+}
+
+.orchard-thread {
+    min-width: 0;
+    background: #fff8f3;
+}
+
+.orchard-thread-person {
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+    margin-top: .15rem;
+}
+
+.orchard-thread-person > div {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 .45rem;
+}
+
+.orchard-thread-person strong {
+    font-weight: 600;
+}
+
+.orchard-thread-person > div > span {
+    color: #6b5366;
+    font-size: .875rem;
+}
+
+.orchard-avatar {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 2.15rem;
+    height: 2.15rem;
+    border-radius: 50%;
+    background: #efd8c8;
+    color: #57352e;
+    font-size: .875rem;
+    font-weight: 600;
+}
+
+.orchard-avatar-agent {
+    background: #e5dbef;
+    color: #543b69;
+}
+
+.orchard-thread .orchard-bubble {
+    margin: 0;
+    padding: .65rem .8rem;
+    border-radius: .25rem .75rem .75rem;
+    background: #efe8ed;
+    color: #382c3b;
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+.orchard-thread .orchard-bubble-reply {
+    border-radius: .75rem .25rem .75rem .75rem;
+    background: var(--orchard-plum);
+    color: #fff7f1;
+}
+
+.orchard-motion .orchard-motion-caption {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem 1rem;
+    margin-top: 1rem;
+}
+
+.orchard-motion-caption strong {
+    display: block;
+    margin-bottom: .2rem;
+    color: var(--black);
+    font-size: 1.125rem;
+    font-weight: 600;
+}
+
+.orchard-motion-caption p {
+    margin: 0;
+    color: var(--gray-600);
+    font-size: 1rem;
+}
+
+.orchard-motion-control {
+    min-width: 4.75rem;
+    min-height: 2.75rem;
+    padding: .5rem .9rem;
+    border: 1px solid #958694;
+    border-radius: 999px;
+    background: #fff;
+    color: #2a2130;
+    font: 600 1rem/1.2 var(--font);
+    cursor: pointer;
+}
+
+.orchard-motion-control:hover {
+    background: #f4ebf1;
+}
+
+.orchard-motion-control:focus-visible {
+    outline: 3px solid #543b69;
+    outline-offset: 3px;
+}
+
+.orchard-beat-second { --orchard-delay: .65s; }
+.orchard-beat-third { --orchard-delay: 1.3s; }
+.orchard-beat-reply { --orchard-delay: 1.85s; }
+.orchard-beat-final { --orchard-delay: 2.35s; }
+.orchard-connector-first { --orchard-delay: .25s; }
+.orchard-connector-second { --orchard-delay: .95s; }
+.orchard-connector-handoff { --orchard-delay: .8s; }
+
+@media (prefers-reduced-motion: no-preference) {
+    [data-motion-playing] .orchard-enter {
+        animation: orchard-arrive .58s var(--orchard-ease) var(--orchard-delay, 0s) both;
+    }
+
+    [data-motion-playing] .orchard-connector::before {
+        animation: orchard-connect-horizontal .5s var(--orchard-ease) var(--orchard-delay) both;
+    }
+
+    [data-motion-playing] .orchard-connector::after {
+        animation: orchard-send-horizontal .55s ease-out var(--orchard-delay) both;
+    }
+}
+
+@keyframes orchard-arrive {
+    from { opacity: 0; transform: translateY(.55rem); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes orchard-connect-horizontal {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
+}
+
+@keyframes orchard-send-horizontal {
+    from { left: 0; opacity: 0; }
+    30% { opacity: 1; }
+    to { left: 100%; opacity: 1; }
+}
+
+@keyframes orchard-connect-vertical {
+    from { transform: scaleY(0); }
+    to { transform: scaleY(1); }
+}
+
+@keyframes orchard-send-vertical {
+    from { top: 0; opacity: 0; }
+    30% { opacity: 1; }
+    to { top: 100%; opacity: 1; }
+}
+
+@media (max-width: 42rem) {
+    .orchard-route-flow,
+    .orchard-handoff-flow {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .orchard-connector {
+        justify-self: center;
+        width: 2px;
+        height: 1.25rem;
+    }
+
+    .orchard-connector::before { transform-origin: center top; }
+
+    .orchard-connector::after { top: 100%; left: 50%; }
+}
+
+@media (max-width: 42rem) and (prefers-reduced-motion: no-preference) {
+    [data-motion-playing] .orchard-connector::before {
+        animation-name: orchard-connect-vertical;
+    }
+
+    [data-motion-playing] .orchard-connector::after {
+        animation-name: orchard-send-vertical;
+    }
+}

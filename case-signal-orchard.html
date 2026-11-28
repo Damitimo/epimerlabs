@@ -17,6 +17,8 @@
     <link rel="manifest" href="site.webmanifest">
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="css/case-studies.css">
+    <link rel="stylesheet" href="css/signal-orchard-motion.css">
+    <script src="js/signal-orchard-motion.js" defer></script>
 </head>
 <body class="concept-page concept-signal-orchard">
     <nav class="navbar navbar-dark">
@@ -106,6 +108,45 @@
                         <figcaption>Routing studio</figcaption>
                     </figure>
                     </div>
+
+                    <figure class="orchard-motion" id="routing-in-motion" aria-labelledby="routing-motion-title" data-orchard-motion>
+                        <div class="orchard-stage" data-motion-stage aria-hidden="true">
+                            <div class="orchard-stage-header">
+                                <strong>Routing studio</strong>
+                                <span>Order changes</span>
+                            </div>
+                            <div class="orchard-route-flow">
+                                <div class="orchard-node orchard-enter">
+                                    <span class="orchard-node-label">Incoming request</span>
+                                    <strong>Change my address</strong>
+                                    <span class="orchard-chip">Order CC-1893</span>
+                                </div>
+                                <span class="orchard-connector orchard-connector-first"></span>
+                                <div class="orchard-node orchard-enter orchard-beat-second">
+                                    <span class="orchard-node-label">Fulfillment check</span>
+                                    <strong>Order unfulfilled</strong>
+                                    <span class="orchard-chip orchard-chip-plum">Rule matched</span>
+                                </div>
+                                <span class="orchard-connector orchard-connector-second"></span>
+                                <div class="orchard-node orchard-node-highlight orchard-enter orchard-beat-third">
+                                    <span class="orchard-node-label">Assigned team</span>
+                                    <strong>Order changes</strong>
+                                    <span class="orchard-chip orchard-chip-peach">Reply in 20 minutes</span>
+                                </div>
+                            </div>
+                            <div class="orchard-alternate">
+                                <span>Already shipped</span>
+                                <span>Explain carrier options</span>
+                            </div>
+                        </div>
+                        <figcaption class="orchard-motion-caption">
+                            <div>
+                                <strong id="routing-motion-title">Follow an address change</strong>
+                                <p>The rule checks fulfillment and sends the unshipped order to the Order changes team.</p>
+                            </div>
+                            <button type="button" class="orchard-motion-control" data-motion-control aria-label="Play routing animation" hidden>Play</button>
+                        </figcaption>
+                    </figure>
                 </div>
             </section>
 
@@ -129,6 +170,43 @@
                         <figcaption>Mobile inbox and reply</figcaption>
                     </figure>
                     </div>
+
+                    <figure class="orchard-motion" id="handoff-in-motion" aria-labelledby="handoff-motion-title" data-orchard-motion>
+                        <div class="orchard-stage orchard-stage-handoff" data-motion-stage aria-hidden="true">
+                            <div class="orchard-stage-header">
+                                <strong>Live chat · SO-1048</strong>
+                                <span>Order CC-1893</span>
+                            </div>
+                            <div class="orchard-handoff-flow">
+                                <div class="orchard-thread orchard-enter">
+                                    <span class="orchard-node-label">Inbox</span>
+                                    <div class="orchard-thread-person">
+                                        <span class="orchard-avatar">MT</span>
+                                        <div><strong>Mia Tran</strong><span>2:14 PM</span></div>
+                                    </div>
+                                    <p class="orchard-bubble">Can I still change the delivery address?</p>
+                                    <span class="orchard-chip orchard-chip-plum orchard-enter orchard-beat-second">Routed to Order changes</span>
+                                </div>
+                                <span class="orchard-connector orchard-connector-handoff"></span>
+                                <div class="orchard-thread orchard-enter orchard-beat-third">
+                                    <span class="orchard-node-label">Mobile thread</span>
+                                    <div class="orchard-thread-person">
+                                        <span class="orchard-avatar orchard-avatar-agent">NR</span>
+                                        <div><strong>Nora Ruiz</strong><span>2:16 PM</span></div>
+                                    </div>
+                                    <p class="orchard-bubble orchard-bubble-reply orchard-enter orchard-beat-reply">I can help, Mia. It hasn’t shipped yet.</p>
+                                    <span class="orchard-chip orchard-chip-peach orchard-enter orchard-beat-final">Reply sent</span>
+                                </div>
+                            </div>
+                        </div>
+                        <figcaption class="orchard-motion-caption">
+                            <div>
+                                <strong id="handoff-motion-title">Pick up the same conversation on mobile</strong>
+                                <p>The order and routing history stay with Mia’s thread so Nora can continue it from her phone.</p>
+                            </div>
+                            <button type="button" class="orchard-motion-control" data-motion-control aria-label="Play mobile handoff animation" hidden>Play</button>
+                        </figcaption>
+                    </figure>
                 </div>
             </section>
 
