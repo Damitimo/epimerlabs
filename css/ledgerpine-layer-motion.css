@@ -1,0 +1,128 @@
+.figma-motion--ledgerpine {
+    --ledgerpine-motion-time: 6500ms;
+}
+
+.figma-motion--ledgerpine [data-motion-active] [data-motion-camera] {
+    transform-origin: 0 0;
+    animation: ledgerpine-review-camera var(--ledgerpine-motion-time) cubic-bezier(.35, 0, .18, 1) both;
+}
+
+.figma-motion--ledgerpine [data-motion-active] [data-motion-cursor] {
+    transform-origin: 0 0;
+    filter: drop-shadow(0 2px 3px #191d3c55);
+    animation: ledgerpine-review-cursor var(--ledgerpine-motion-time) cubic-bezier(.28, 0, .18, 1) both;
+}
+
+/* Keep the summary and evidence in view while the original Figma layers take focus. */
+.figma-motion--ledgerpine [data-motion-active] :is(
+    [data-layer="1:437"], [data-layer="1:441"], [data-layer="1:445"]
+) {
+    animation: ledgerpine-summary-context var(--ledgerpine-motion-time) ease-in-out both;
+}
+
+.figma-motion--ledgerpine [data-motion-active] :is(
+    [data-layer="1:467"], [data-layer="1:468"]
+) {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: ledgerpine-flag-focus var(--ledgerpine-motion-time) cubic-bezier(.22, 1, .36, 1) both;
+}
+
+.figma-motion--ledgerpine [data-motion-active] [data-layer="1:467"] {
+    animation-name: ledgerpine-flag-focus, ledgerpine-flag-outline;
+}
+
+.figma-motion--ledgerpine [data-motion-active] [data-layer="1:469"] {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: ledgerpine-inspect-press var(--ledgerpine-motion-time) ease-in-out both;
+}
+
+.figma-motion--ledgerpine [data-motion-active] :is(
+    [data-layer="1:485"], [data-layer="1:486"], [data-layer="1:487"], [data-layer="1:488"]
+) {
+    animation: ledgerpine-note-rise var(--ledgerpine-motion-time) cubic-bezier(.22, 1, .36, 1) both;
+}
+
+.figma-motion--ledgerpine [data-motion-active] [data-layer="1:485"] {
+    animation-name: ledgerpine-note-rise, ledgerpine-note-outline;
+}
+
+.figma-motion--ledgerpine [data-motion-active] [data-layer="1:489"] {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: ledgerpine-clarification-press var(--ledgerpine-motion-time) cubic-bezier(.22, 1, .36, 1) both;
+}
+
+.figma-motion--ledgerpine [data-motion-active] [data-layer="1:493"] {
+    animation: ledgerpine-decision-hold var(--ledgerpine-motion-time) ease-in-out both;
+}
+
+@keyframes ledgerpine-review-camera {
+    0%, 8%, 96%, 100% { transform: translate(0, 0) scale(1); }
+    22%, 33% { transform: translate(-90px, -84px) scale(1.18); }
+    52%, 80% { transform: translate(-263px, -89px) scale(1.22); }
+}
+
+@keyframes ledgerpine-review-cursor {
+    0%, 9% { opacity: 0; transform: translate(390px, 576px); }
+    16% { opacity: 1; transform: translate(628px, 438px); }
+    23%, 26% { opacity: 1; transform: translate(799px, 407px); }
+    28% { opacity: 1; transform: translate(799px, 407px) scale(.79); }
+    34% { opacity: 1; transform: translate(799px, 407px); }
+    50%, 53% { opacity: 1; transform: translate(1045px, 347px); }
+    62%, 66% { opacity: 1; transform: translate(933px, 505px); }
+    68% { opacity: 1; transform: translate(933px, 505px) scale(.77); }
+    74% { opacity: 1; transform: translate(933px, 505px); }
+    83%, 100% { opacity: 0; transform: translate(968px, 516px); }
+}
+
+@keyframes ledgerpine-summary-context {
+    0%, 7%, 92%, 100% { opacity: 1; }
+    23%, 78% { opacity: .58; }
+}
+
+@keyframes ledgerpine-flag-focus {
+    0%, 14%, 40%, 100% { transform: scale(1); }
+    25%, 33% { transform: scale(1.075); }
+}
+
+@keyframes ledgerpine-flag-outline {
+    0%, 14%, 42%, 100% { filter: none; }
+    25%, 33% { filter: drop-shadow(0 2px 7px #c17c3966); }
+}
+
+@keyframes ledgerpine-inspect-press {
+    0%, 24%, 35%, 100% { transform: scale(1); }
+    28% { transform: scale(.91); }
+}
+
+@keyframes ledgerpine-note-rise {
+    0%, 30%, 61%, 100% { transform: translateY(0); }
+    48%, 54% { transform: translateY(-7px); }
+}
+
+@keyframes ledgerpine-note-outline {
+    0%, 31%, 65%, 100% { filter: none; }
+    46%, 57% { filter: drop-shadow(0 5px 12px #4238754d); }
+}
+
+@keyframes ledgerpine-clarification-press {
+    0%, 55%, 84%, 100% { transform: scale(1); filter: none; }
+    62%, 65% { transform: scale(1.035); filter: drop-shadow(0 0 8px #52539188); }
+    68% { transform: scale(.965); filter: drop-shadow(0 0 3px #52539166); }
+    72%, 76% { transform: scale(1.015); filter: drop-shadow(0 3px 8px #52539188); }
+}
+
+@keyframes ledgerpine-decision-hold {
+    0%, 68%, 88%, 100% { filter: none; }
+    74%, 81% { filter: drop-shadow(0 1px 7px #c17c394a); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .figma-motion--ledgerpine [data-motion-active] [data-motion-camera],
+    .figma-motion--ledgerpine [data-motion-active] [data-motion-cursor],
+    .figma-motion--ledgerpine [data-motion-active] [data-layer] {
+        animation: none;
+    }
+}

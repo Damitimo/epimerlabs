@@ -1,0 +1,132 @@
+@media (prefers-reduced-motion: no-preference) {
+    .figma-motion--morrowdesk [data-motion-active] [data-motion-camera] {
+        transform-box: view-box;
+        transform-origin: 0 0;
+        animation: morrowdesk-camera 6500ms cubic-bezier(.35, 0, .18, 1) both;
+    }
+
+    .figma-motion--morrowdesk [data-motion-active] [data-motion-cursor] {
+        transform-origin: 0 0;
+        animation: morrowdesk-cursor 6500ms cubic-bezier(.35, 0, .18, 1) both;
+    }
+
+    /* The native outline selection, document text and investment callout. */
+    .figma-motion--morrowdesk [data-motion-active] [data-layer="1:654"] rect {
+        animation: morrowdesk-scope-selection 6500ms ease both;
+    }
+
+    .figma-motion--morrowdesk [data-motion-active] :is(
+        [data-layer="1:679"], [data-layer="1:680"], [data-layer="1:681"]
+    ) {
+        animation: morrowdesk-scope-preview 790ms 1040ms cubic-bezier(.2, .75, .25, 1);
+    }
+
+    .figma-motion--morrowdesk [data-motion-active] :is(
+        [data-layer="1:683"], [data-layer="1:684"], [data-layer="1:685"]
+    ) {
+        animation: morrowdesk-scope-preview 790ms 1170ms cubic-bezier(.2, .75, .25, 1);
+    }
+
+    .figma-motion--morrowdesk [data-motion-active] :is(
+        [data-layer="1:687"], [data-layer="1:688"], [data-layer="1:689"]
+    ) {
+        animation: morrowdesk-scope-preview 790ms 1300ms cubic-bezier(.2, .75, .25, 1);
+    }
+
+    .figma-motion--morrowdesk [data-motion-active] :is(
+        [data-layer="1:691"], [data-layer="1:692"], [data-layer="1:693"]
+    ) {
+        animation: morrowdesk-scope-preview 790ms 1430ms cubic-bezier(.2, .75, .25, 1);
+    }
+
+    .figma-motion--morrowdesk [data-motion-active] [data-layer="1:694"] rect {
+        animation: morrowdesk-investment 6500ms ease both;
+    }
+
+    /* The native settings panel and its actual field, toggle and button layers. */
+    .figma-motion--morrowdesk [data-motion-active] [data-layer="1:700"] rect {
+        animation: morrowdesk-settings 6500ms ease both;
+    }
+
+    .figma-motion--morrowdesk [data-motion-active] :is(
+        [data-layer="1:704"], [data-layer="1:713"]
+    ) text {
+        animation: morrowdesk-setting-ink 6500ms ease both;
+    }
+
+    .figma-motion--morrowdesk [data-motion-active] [data-layer="1:714"] rect {
+        animation: morrowdesk-switch-track 6500ms ease both;
+    }
+
+    .figma-motion--morrowdesk [data-motion-active] [data-layer="1:715"] {
+        animation: morrowdesk-switch-thumb 6500ms cubic-bezier(.2, .9, .34, 1.15) both;
+    }
+
+    .figma-motion--morrowdesk [data-motion-active] [data-layer="1:642"] {
+        animation: morrowdesk-send-focus 6500ms ease both;
+    }
+}
+
+@keyframes morrowdesk-camera {
+    0%, 13%, 88%, 100% { transform: translate(0, 0) scale(1); }
+    26%, 38% { transform: translate(-79px, -115px) scale(1.15); }
+    53%, 75% { transform: translate(-276px, -83px) scale(1.235); }
+}
+
+@keyframes morrowdesk-cursor {
+    0%, 4% { opacity: 0; transform: translate(61px, 208px); }
+    7% { opacity: 1; transform: translate(68px, 214px); }
+    11% { opacity: 1; transform: translate(121px, 262px); }
+    12.5% { opacity: 1; transform: translate(121px, 262px) scale(.78); }
+    14% { opacity: 1; transform: translate(121px, 262px); }
+    19%, 47% { opacity: 0; transform: translate(95px, 202px); }
+    52% { opacity: 1; transform: translate(949px, 183px); }
+    57% { opacity: 1; transform: translate(980px, 239px); }
+    63% { opacity: 1; transform: translate(1102px, 431px); }
+    65% { opacity: 1; transform: translate(1102px, 431px) scale(.78); }
+    68% { opacity: 1; transform: translate(1102px, 431px); }
+    73% { opacity: 0; transform: translate(1100px, 379px); }
+    88% { opacity: 0; transform: translate(1064px, 70px); }
+    91%, 95% { opacity: 1; transform: translate(1113px, 44px); }
+    100% { opacity: 0; transform: translate(1123px, 57px); }
+}
+
+@keyframes morrowdesk-scope-selection {
+    0%, 8%, 39%, 100% { fill: #ede8f8; }
+    15%, 28% { fill: #dbcef6; }
+}
+
+@keyframes morrowdesk-scope-preview {
+    0%, 100% { opacity: 1; transform: translateY(0); }
+    16% { opacity: .35; transform: translateY(9px); }
+}
+
+@keyframes morrowdesk-investment {
+    0%, 25%, 50%, 100% { fill: #fbf1d5; }
+    32%, 40% { fill: #f2d57e; }
+}
+
+@keyframes morrowdesk-settings {
+    0%, 43%, 85%, 100% { stroke: #e8e4eb; }
+    53%, 75% { stroke: #ac98d9; }
+}
+
+@keyframes morrowdesk-setting-ink {
+    0%, 45%, 78%, 100% { fill: #262039; }
+    54%, 73% { fill: #5c46aa; }
+}
+
+@keyframes morrowdesk-switch-track {
+    0%, 63% { fill: #e8e4eb; }
+    68%, 100% { fill: #5c46aa; }
+}
+
+@keyframes morrowdesk-switch-thumb {
+    0%, 63% { transform: translateX(-16px); }
+    69%, 100% { transform: translateX(0); }
+}
+
+@keyframes morrowdesk-send-focus {
+    0%, 87%, 100% { filter: none; transform: translateY(0); }
+    91%, 96% { filter: drop-shadow(0 4px 6px #39295b55); transform: translateY(-2px); }
+}

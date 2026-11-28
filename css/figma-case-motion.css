@@ -1,0 +1,76 @@
+.figma-motion {
+    width: 100%;
+    margin: clamp(2rem, 5vw, 4rem) auto 0;
+    scroll-margin-top: 6.5rem;
+}
+
+.figma-motion-stage {
+    display: grid;
+    overflow: hidden;
+    isolation: isolate;
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius);
+    background: var(--concept-bg);
+}
+
+.figma-motion-stage > :is(img, svg) {
+    grid-area: 1 / 1;
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.figma-motion-stage > svg { visibility: hidden; }
+.figma-motion-stage[data-motion-active] > svg { visibility: visible; }
+.figma-motion-stage[data-motion-active] > img { visibility: hidden; }
+
+.figma-motion-caption {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem 1.75rem;
+    padding: clamp(1rem, 2.5vw, 1.5rem) 0 0;
+}
+
+.figma-motion-caption > div { flex: 1 1 28rem; }
+
+.figma-motion-caption strong {
+    color: var(--black);
+    font-size: clamp(1.15rem, 2.6vw, 1.5rem);
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+.figma-motion-caption p {
+    max-width: 41rem;
+    margin: 0.35rem 0 0;
+    color: var(--gray-600);
+    font-size: 1rem;
+    line-height: 1.55;
+}
+
+.figma-motion-control {
+    min-width: 6rem;
+    min-height: 2.75rem;
+    padding: 0.55rem 1.1rem;
+    border: 1px solid var(--gray-300, #d1d5d4);
+    border-radius: 2rem;
+    background: var(--white, #fff);
+    color: var(--black);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.figma-motion-control:hover {
+    border-color: var(--black);
+    background: var(--off-white, #f5f6f4);
+}
+
+.figma-motion-control:focus-visible {
+    outline: 2px solid var(--black);
+    outline-offset: 3px;
+}
+
+.figma-motion-control[hidden] { display: none; }

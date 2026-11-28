@@ -17,6 +17,9 @@
     <link rel="manifest" href="site.webmanifest">
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="css/case-studies.css">
+    <link rel="stylesheet" href="css/figma-case-motion.css">
+    <link rel="stylesheet" href="css/vesper-index-layer-motion.css">
+    <script src="js/figma-case-motion.js" defer></script>
 </head>
 <body class="concept-page concept-vesper-index">
     <nav class="navbar navbar-dark">
@@ -98,6 +101,18 @@
                         <h2 id="chapter-2">Review exceptions with the evidence in view</h2>
                         <p>The transfer detail places network confirmations and the proposed internal match beside the selected movement. The policy monitor keeps each threshold, observation, and activity record together, so a reviewer can see why an item was flagged before acknowledging it.</p>
                     </div>
+                    <figure class="figma-motion figma-motion--vesper-index" id="transfer-reconciliation-demo" data-figma-motion data-motion-duration="6500" aria-labelledby="transfer-reconciliation-demo-title">
+                        <div class="figma-motion-stage" data-figma-stage aria-hidden="true">
+                            <img src="images/case-studies/vesper-index/workflow-motion.svg" alt="" width="1182" height="709" loading="lazy" decoding="async">
+                        </div>
+                        <figcaption class="figma-motion-caption">
+                            <div>
+                                <strong id="transfer-reconciliation-demo-title">Reconcile an inbound USDC transfer</strong>
+                                <p>The analyst selects the unmatched transfer, reviews network confirmations, and checks the suggested subscription against the amount, asset, and destination. Confirming the match updates the status in the ledger and transfer detail.</p>
+                            </div>
+                            <button class="figma-motion-control" type="button" data-motion-control hidden>Play</button>
+                        </figcaption>
+                    </figure>
                     <div class="concept-figures">
                     <figure>
                         <a href="images/case-studies/vesper-index/transfers.webp" aria-label="Open transfer reconciliation image at full size">
