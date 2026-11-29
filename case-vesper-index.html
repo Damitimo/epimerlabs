@@ -16,7 +16,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
     <link rel="manifest" href="site.webmanifest">
     <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="css/case-studies.css">
+    <link rel="stylesheet" href="css/case-studies.css?v=2">
     <link rel="stylesheet" href="css/figma-case-motion.css">
     <link rel="stylesheet" href="css/vesper-index-layer-motion.css">
     <script src="js/figma-case-motion.js" defer></script>
@@ -144,6 +144,26 @@
                         <figcaption>Committee reporting</figcaption>
                     </figure>
                     </div>
+                </div>
+            </section>
+
+            <section class="concept-stack" id="implementation-stack" aria-labelledby="implementation-stack-title">
+                <div class="container">
+                    <h2 id="implementation-stack-title">Implementation stack</h2>
+                    <dl class="concept-brief-grid concept-stack-grid">
+                        <div>
+                            <dt>Design source</dt>
+                            <dd>Editable Figma screens for positions, exposure, transfers, and committee reporting.</dd>
+                        </div>
+                        <div>
+                            <dt>Web demo</dt>
+                            <dd>HTML, SVG, CSS keyframes, and vanilla JavaScript on Vercel. The transfer walkthrough updates the ledger row and detail panel together.</dd>
+                        </div>
+                        <div>
+                            <dt>Reference architecture</dt>
+                            <dd>A TypeScript dashboard, a Python risk service, and a PostgreSQL ledger. Time-stamped position snapshots feed exposure and stress calculations. Reconciliation shows the evidence behind a suggested match for analyst confirmation.</dd>
+                        </div>
+                    </dl>
                 </div>
             </section>
 

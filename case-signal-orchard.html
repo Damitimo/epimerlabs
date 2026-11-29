@@ -16,7 +16,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
     <link rel="manifest" href="site.webmanifest">
     <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="css/case-studies.css">
+    <link rel="stylesheet" href="css/case-studies.css?v=2">
     <link rel="stylesheet" href="css/signal-orchard-motion.css">
     <script src="js/signal-orchard-motion.js" defer></script>
 </head>
@@ -207,6 +207,26 @@
                             <button type="button" class="orchard-motion-control" data-motion-control aria-label="Play mobile handoff animation" hidden>Play</button>
                         </figcaption>
                     </figure>
+                </div>
+            </section>
+
+            <section class="concept-stack" id="implementation-stack" aria-labelledby="implementation-stack-title">
+                <div class="container">
+                    <h2 id="implementation-stack-title">Implementation stack</h2>
+                    <dl class="concept-brief-grid concept-stack-grid">
+                        <div>
+                            <dt>Design source</dt>
+                            <dd>Editable Figma designs for the desktop inbox, routing studio, and mobile handoff.</dd>
+                        </div>
+                        <div>
+                            <dt>Web demo</dt>
+                            <dd>HTML, CSS keyframes, and vanilla JavaScript on Vercel. The routing and handoff demos animate browser-native interface elements.</dd>
+                        </div>
+                        <div>
+                            <dt>Reference architecture</dt>
+                            <dd>A Next.js interface with TypeScript routing rules and PostgreSQL conversation records. Inbound messages attach to a shared thread. Fulfillment rules set the queue and reply target, and both desktop and mobile use the same conversation ID.</dd>
+                        </div>
+                    </dl>
                 </div>
             </section>
 

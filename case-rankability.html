@@ -16,7 +16,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
     <link rel="manifest" href="site.webmanifest">
     <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="css/case-studies.css">
+    <link rel="stylesheet" href="css/case-studies.css?v=2">
     <link rel="stylesheet" href="css/figma-case-motion.css">
     <link rel="stylesheet" href="css/rankability-layer-motion.css">
     <script src="js/figma-case-motion.js" defer></script>
@@ -144,6 +144,26 @@
                             <figcaption>Content monitor</figcaption>
                         </figure>
                     </div>
+                </div>
+            </section>
+
+            <section class="concept-stack" id="implementation-stack" aria-labelledby="implementation-stack-title">
+                <div class="container">
+                    <h2 id="implementation-stack-title">Implementation stack</h2>
+                    <dl class="concept-brief-grid concept-stack-grid">
+                        <div>
+                            <dt>Design source</dt>
+                            <dd>Editable Figma screens and components, with SVG layers from the editorial review screen.</dd>
+                        </div>
+                        <div>
+                            <dt>Web demo</dt>
+                            <dd>HTML, CSS keyframes, and vanilla JavaScript on Vercel. The SVG walkthrough links open checklist items to the editor’s comments.</dd>
+                        </div>
+                        <div>
+                            <dt>Reference architecture</dt>
+                            <dd>A Next.js editor over PostgreSQL records for briefs, dated sources, and published versions. An LLM drafts section outlines from linked evidence. Editors verify citations and approve publication.</dd>
+                        </div>
+                    </dl>
                 </div>
             </section>
 

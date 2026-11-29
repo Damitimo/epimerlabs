@@ -16,7 +16,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
     <link rel="manifest" href="site.webmanifest">
     <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="css/case-studies.css">
+    <link rel="stylesheet" href="css/case-studies.css?v=2">
     <link rel="stylesheet" href="css/figma-case-motion.css">
     <link rel="stylesheet" href="css/ledgerpine-layer-motion.css">
     <script src="js/figma-case-motion.js" defer></script>
@@ -144,6 +144,26 @@
                             <button class="figma-motion-control" type="button" data-motion-control hidden>Play</button>
                         </figcaption>
                     </figure>
+                </div>
+            </section>
+
+            <section class="concept-stack" id="implementation-stack" aria-labelledby="implementation-stack-title">
+                <div class="container">
+                    <h2 id="implementation-stack-title">Implementation stack</h2>
+                    <dl class="concept-brief-grid concept-stack-grid">
+                        <div>
+                            <dt>Design source</dt>
+                            <dd>Editable Figma screens for the borrower portal and lender review workspace.</dd>
+                        </div>
+                        <div>
+                            <dt>Web demo</dt>
+                            <dd>HTML, SVG, CSS keyframes, and vanilla JavaScript on Vercel. The review sequence moves from the flagged document to its note and clarification request.</dd>
+                        </div>
+                        <div>
+                            <dt>Reference architecture</dt>
+                            <dd>Next.js borrower and reviewer views, PostgreSQL application records, and private S3 object storage. OCR extracts document metadata for review. Access and verification have separate states, and the reviewer records the decision.</dd>
+                        </div>
+                    </dl>
                 </div>
             </section>
 

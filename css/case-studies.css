@@ -103,6 +103,7 @@
 
 .concept-brief,
 .concept-story,
+.concept-stack,
 .concept-benchmarks {
     padding: clamp(3rem, 7vw, 6rem) 0;
 }
@@ -140,6 +141,7 @@
 }
 
 .concept-story-copy h2,
+.concept-stack h2,
 .concept-benchmarks h2 {
     margin-bottom: 0.8rem;
     font-size: clamp(2rem, 4.4vw, 3.45rem);
@@ -168,6 +170,17 @@
 }
 
 .concept-figures figcaption { color: var(--gray-600); }
+
+.concept-stack {
+    border-top: 1px solid var(--gray-200);
+    scroll-margin-top: 6.5rem;
+}
+
+.concept-stack h2 { margin-bottom: 1.75rem; }
+
+.concept-stack-grid {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 0.9fr) minmax(0, 1.25fr);
+}
 
 .concept-benchmarks { background: var(--concept-bg); }
 
