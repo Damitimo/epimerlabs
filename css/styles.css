@@ -2832,10 +2832,9 @@ p {
         border-radius: var(--radius);
         font-size: 0.875rem;
     }
-    .contact-section { padding: 4rem 0; }
+    .contact-section { padding: 0 0 4rem; }
     .contact-info { position: static; }
     .contact-other .models-grid { grid-template-columns: 1fr; }
-    .contact-hero { padding: 8rem 0 3.5rem; }
 
     .model-card { padding: 2rem; }
     .mission-box,
@@ -2884,6 +2883,8 @@ p {
     .footer-bottom { flex-direction: column; text-align: center; }
 
     .page-hero { min-height: auto; padding: 8rem 0 4rem; }
+    .contact-hero { padding-bottom: var(--space-md); }
+    .contact-hero .page-hero-subtitle { margin-bottom: 0; }
 
     .cta-section { padding: 4.5rem 0; }
     .cta-content h2 { margin-bottom: 2rem; }
