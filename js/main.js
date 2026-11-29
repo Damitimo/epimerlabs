@@ -4,36 +4,52 @@
 // ==============================
 
 // ---------- Mobile Menu ----------
+const navbar = document.querySelector('.navbar');
 const menuToggle = document.getElementById('menuToggle');
 const navMenu = document.getElementById('navMenu');
 
-if (menuToggle && navMenu) {
-    menuToggle.addEventListener('click', () => {
-        navMenu.classList.toggle('active');
-        menuToggle.classList.toggle('active');
-        navbar.classList.toggle('menu-open', navMenu.classList.contains('active'));
-        document.body.style.overflow = navMenu.classList.contains('active') ? 'hidden' : '';
+if (navbar && menuToggle && navMenu) {
+    const mobileNav = window.matchMedia('(max-width: 768px)');
+    const isMenuOpen = () => menuToggle.getAttribute('aria-expanded') === 'true';
+
+    const setMenuOpen = (open) => {
+        navMenu.classList.toggle('active', open);
+        menuToggle.classList.toggle('active', open);
+        navbar.classList.toggle('menu-open', open);
+        menuToggle.setAttribute('aria-expanded', String(open));
+    };
+
+    menuToggle.addEventListener('click', () => setMenuOpen(!isMenuOpen()));
+
+    navMenu.addEventListener('click', (event) => {
+        if (event.target.closest('a')) setMenuOpen(false);
     });
 
-    navMenu.querySelectorAll('a').forEach(link => {
-        link.addEventListener('click', () => {
-            navMenu.classList.remove('active');
-            menuToggle.classList.remove('active');
-            navbar.classList.remove('menu-open');
-            document.body.style.overflow = '';
-        });
+    document.addEventListener('click', (event) => {
+        if (isMenuOpen() && !navbar.contains(event.target)) setMenuOpen(false);
+    });
+
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && isMenuOpen()) {
+            setMenuOpen(false);
+            menuToggle.focus();
+        }
+    });
+
+    navbar.addEventListener('focusout', (event) => {
+        if (isMenuOpen() && event.relatedTarget && !navbar.contains(event.relatedTarget)) {
+            setMenuOpen(false);
+        }
+    });
+
+    mobileNav.addEventListener('change', (event) => {
+        if (!event.matches) setMenuOpen(false);
     });
 }
 
 // ---------- Navbar Scroll Effect ----------
-const navbar = document.querySelector('.navbar');
-
 const handleScroll = () => {
-    if (window.scrollY > 60) {
-        navbar.classList.add('scrolled');
-    } else {
-        navbar.classList.remove('scrolled');
-    }
+    navbar?.classList.toggle('scrolled', window.scrollY > 60);
 };
 
 window.addEventListener('scroll', handleScroll, { passive: true });
