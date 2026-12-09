@@ -1,0 +1,91 @@
+.figma-motion--orchard-hero {
+    --orchard-hero-duration: 8.2s;
+    --orchard-hero-ease: cubic-bezier(0.24, 0.72, 0.26, 1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .figma-motion--orchard-hero [data-motion-active] [data-orchard-priority] {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: orchard-priority-surface var(--orchard-hero-duration) var(--orchard-hero-ease) infinite;
+    }
+
+    .figma-motion--orchard-hero [data-motion-active] [data-orchard-rings] {
+        transform-box: fill-box;
+        transform-origin: 57% 88%;
+        animation: orchard-priority-rings var(--orchard-hero-duration) ease-out infinite;
+    }
+
+    .figma-motion--orchard-hero [data-motion-active] [data-orchard-spark] {
+        animation: orchard-spark-reveal var(--orchard-hero-duration) linear infinite;
+        animation-delay: calc(var(--orchard-spark-step) * 75ms);
+        animation-fill-mode: backwards;
+    }
+
+    .figma-motion--orchard-hero [data-motion-active] [data-orchard-queue] {
+        transform-box: fill-box;
+        transform-origin: left center;
+        animation: orchard-queue-forward var(--orchard-hero-duration) var(--orchard-hero-ease) infinite;
+    }
+
+    .figma-motion--orchard-hero [data-motion-active] [data-orchard-signal] {
+        stroke-dasharray: 1;
+        animation: orchard-signal-travel var(--orchard-hero-duration) var(--orchard-hero-ease) infinite;
+    }
+
+    .figma-motion--orchard-hero [data-motion-active] [data-orchard-phone] {
+        transform-box: fill-box;
+        transform-origin: center bottom;
+        animation: orchard-phone-focus var(--orchard-hero-duration) var(--orchard-hero-ease) infinite;
+    }
+
+    .figma-motion--orchard-hero [data-motion-active] [data-orchard-mobile-part="route"] {
+        animation: orchard-mobile-route var(--orchard-hero-duration) var(--orchard-hero-ease) infinite;
+    }
+
+    .figma-motion--orchard-hero [data-motion-active] [data-orchard-mobile-part="reply"] {
+        animation: orchard-mobile-reply var(--orchard-hero-duration) var(--orchard-hero-ease) infinite;
+    }
+
+    @keyframes orchard-priority-surface {
+        0%, 5%, 100% { opacity: 0.78; transform: translate(8px, 15px) scale(0.985); }
+        18%, 85% { opacity: 1; transform: none; }
+    }
+
+    @keyframes orchard-priority-rings {
+        0%, 4%, 100% { opacity: 0.35; transform: scale(0.82); }
+        18%, 85% { opacity: 1; transform: none; }
+    }
+
+    @keyframes orchard-spark-reveal {
+        0%, 13%, 100% { opacity: 0.15; }
+        18%, 94% { opacity: 1; }
+    }
+
+    @keyframes orchard-queue-forward {
+        0%, 19%, 100% { opacity: 0.4; transform: translateX(-18px) scale(0.975); }
+        37%, 85% { opacity: 1; transform: none; }
+    }
+
+    @keyframes orchard-signal-travel {
+        0%, 36% { opacity: 0; stroke-dashoffset: 1; }
+        41% { opacity: 1; }
+        58%, 86% { opacity: 1; stroke-dashoffset: 0; }
+        100% { opacity: 0; stroke-dashoffset: 0; }
+    }
+
+    @keyframes orchard-phone-focus {
+        0%, 40%, 100% { opacity: 0.62; transform: translateY(13px) scale(0.985); }
+        62%, 86% { opacity: 1; transform: none; }
+    }
+
+    @keyframes orchard-mobile-route {
+        0%, 44%, 100% { opacity: 0.22; transform: translateX(-9px); }
+        59%, 88% { opacity: 1; transform: none; }
+    }
+
+    @keyframes orchard-mobile-reply {
+        0%, 58%, 100% { opacity: 0.16; transform: translateY(12px); }
+        72%, 88% { opacity: 1; transform: none; }
+    }
+}

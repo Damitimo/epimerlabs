@@ -17,9 +17,10 @@
     <link rel="manifest" href="site.webmanifest">
     <link rel="stylesheet" href="css/styles.css?v=42">
     <link rel="stylesheet" href="css/case-studies.css?v=2">
-    <link rel="stylesheet" href="css/figma-case-motion.css">
+    <link rel="stylesheet" href="css/figma-case-motion.css?v=3">
     <link rel="stylesheet" href="css/vesper-index-layer-motion.css">
-    <script src="js/figma-case-motion.js" defer></script>
+    <link rel="stylesheet" href="css/vesper-index-hero-motion.css">
+    <script src="js/figma-case-motion.js?v=2" defer></script>
 </head>
 <body class="concept-page concept-vesper-index">
     <nav class="navbar navbar-dark">
@@ -44,11 +45,23 @@
                     <span class="concept-kicker">Vesper Index · Completed design and development project</span>
                     <h1 id="case-title">A clearer read on portfolio risk.</h1>
                     <p class="concept-deck">An exception-first workspace for tracing digital-asset exposure, reconciling transfers, and briefing an investment committee.</p>
-                    <figure>
-                        <a href="images/case-studies/vesper-index/overview.webp" aria-label="Open portfolio overview image at full size" class="concept-hero-media">
-                            <img src="images/case-studies/vesper-index/overview.webp" alt="Dark Vesper Index dashboard with a portfolio value chart, allocation summary, and risk exceptions" width="1440" height="960" fetchpriority="high" decoding="async">
-                        </a>
-                        <figcaption>Portfolio overview</figcaption>
+                    <figure class="figma-motion figma-motion--product-hero figma-motion--vesper-hero" id="vesper-product-motion" data-figma-motion data-motion-loop aria-labelledby="vesper-product-motion-title">
+                        <div class="figma-motion-stage product-hero-stage" data-figma-stage aria-hidden="true">
+                            <picture>
+                                <source media="(max-width: 600px)" srcset="images/case-studies/vesper-index/hero-motion-mobile.svg" width="720" height="864">
+                                <img src="images/case-studies/vesper-index/hero-motion.svg" alt="" width="1280" height="760" fetchpriority="high" decoding="async">
+                            </picture>
+                        </div>
+                        <figcaption class="figma-motion-caption">
+                            <div>
+                                <strong id="vesper-product-motion-title">Portfolio overview in motion</strong>
+                                <p>The portfolio value trace draws in and marks the November 23 close. Asset allocation fills in, then the watchlist lifts to spotlight the stablecoin issuer concentration alert.</p>
+                            </div>
+                            <div class="product-hero-actions">
+                                <button class="figma-motion-control" type="button" data-motion-control hidden>Play</button>
+                                <a href="images/case-studies/vesper-index/overview.webp">View dashboard</a>
+                            </div>
+                        </figcaption>
                     </figure>
                 </div>
             </header>

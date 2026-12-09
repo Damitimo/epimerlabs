@@ -17,9 +17,10 @@
     <link rel="manifest" href="site.webmanifest">
     <link rel="stylesheet" href="css/styles.css?v=42">
     <link rel="stylesheet" href="css/case-studies.css?v=2">
-    <link rel="stylesheet" href="css/figma-case-motion.css">
+    <link rel="stylesheet" href="css/figma-case-motion.css?v=3">
     <link rel="stylesheet" href="css/morrowdesk-layer-motion.css">
-    <script src="js/figma-case-motion.js" defer></script>
+    <link rel="stylesheet" href="css/morrowdesk-hero-motion.css">
+    <script src="js/figma-case-motion.js?v=2" defer></script>
 </head>
 <body class="concept-page concept-morrowdesk">
     <nav class="navbar navbar-dark">
@@ -44,11 +45,23 @@
                     <span class="concept-kicker">Morrowdesk · Completed design and development project</span>
                     <h1 id="case-title">From the first yes to the last invoice.</h1>
                     <p class="concept-deck">A client workspace for independent studios that keeps follow-ups, proposals, and billing tied to the same relationship.</p>
-                    <figure>
-                        <a href="images/case-studies/morrowdesk/overview.webp" aria-label="Open studio overview image at full size" class="concept-hero-media">
-                            <img src="images/case-studies/morrowdesk/overview.webp" alt="Morrowdesk overview with a revenue chart, recent client activity, and prioritized follow-ups" width="1440" height="960" fetchpriority="high" decoding="async">
-                        </a>
-                        <figcaption>Studio overview</figcaption>
+                    <figure class="figma-motion figma-motion--product-hero figma-motion--morrowdesk-hero" id="morrowdesk-product-motion" data-figma-motion data-motion-loop aria-labelledby="morrowdesk-product-motion-title">
+                        <div class="figma-motion-stage product-hero-stage" data-figma-stage aria-hidden="true">
+                            <picture>
+                                <source media="(max-width: 600px)" srcset="images/case-studies/morrowdesk/hero-motion-mobile.svg" width="720" height="864">
+                                <img src="images/case-studies/morrowdesk/hero-motion.svg" alt="" width="1280" height="760" fetchpriority="high" decoding="async">
+                            </picture>
+                        </div>
+                        <figcaption class="figma-motion-caption">
+                            <div>
+                                <strong id="morrowdesk-product-motion-title">From proposal to invoice</strong>
+                                <p>The Lumen Goods proposal opens to its scope and pricing. Acceptance comes into view, followed by a sent invoice for the same client.</p>
+                            </div>
+                            <div class="product-hero-actions">
+                                <button class="figma-motion-control" type="button" data-motion-control hidden>Play</button>
+                                <a href="images/case-studies/morrowdesk/overview.webp">View studio overview</a>
+                            </div>
+                        </figcaption>
                     </figure>
                 </div>
             </header>

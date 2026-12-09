@@ -1,0 +1,97 @@
+@media (prefers-reduced-motion: no-preference) {
+    .figma-motion--vesper-hero [data-motion-active] {
+        --vesper-hero-cycle: 10.4s;
+        --vesper-hero-ease: cubic-bezier(.22, .65, .22, 1);
+    }
+
+    .figma-motion--vesper-hero [data-motion-active] [data-vesper-part="trace"] path {
+        stroke-dasharray: 1000;
+        animation: vesper-hero-trace var(--vesper-hero-cycle) linear infinite;
+    }
+
+    .figma-motion--vesper-hero [data-motion-active] [data-vesper-part="area"] {
+        animation: vesper-hero-area var(--vesper-hero-cycle) linear infinite;
+    }
+
+    .figma-motion--vesper-hero [data-motion-active] [data-vesper-part="crosshair"] {
+        animation: vesper-hero-crosshair var(--vesper-hero-cycle) ease-out infinite;
+    }
+
+    .figma-motion--vesper-hero [data-motion-active] [data-vesper-part="point"] {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: vesper-hero-point var(--vesper-hero-cycle) var(--vesper-hero-ease) infinite;
+    }
+
+    .figma-motion--vesper-hero [data-motion-active] [data-vesper-part="marker"] {
+        animation: vesper-hero-marker var(--vesper-hero-cycle) var(--vesper-hero-ease) infinite;
+    }
+
+    .figma-motion--vesper-hero [data-motion-active] [data-vesper-segment] {
+        transform-box: fill-box;
+        transform-origin: left center;
+        animation: vesper-hero-allocation var(--vesper-hero-cycle) var(--vesper-hero-ease) infinite both;
+        animation-delay: var(--vesper-segment-delay, 0s);
+    }
+
+    .figma-motion--vesper-hero [data-vesper-segment="2"] { --vesper-segment-delay: .12s; }
+    .figma-motion--vesper-hero [data-vesper-segment="3"] { --vesper-segment-delay: .24s; }
+    .figma-motion--vesper-hero [data-vesper-segment="4"] { --vesper-segment-delay: .36s; }
+
+    .figma-motion--vesper-hero [data-motion-active] [data-vesper-part="watchlist"] {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: vesper-hero-watchlist var(--vesper-hero-cycle) var(--vesper-hero-ease) infinite;
+    }
+
+    .figma-motion--vesper-hero [data-motion-active] [data-vesper-part="alert"] {
+        animation: vesper-hero-alert var(--vesper-hero-cycle) ease-in-out infinite;
+    }
+}
+
+@keyframes vesper-hero-trace {
+    0%, 4% { stroke-dashoffset: 1000; opacity: 0; }
+    6% { opacity: 1; }
+    34%, 94% { stroke-dashoffset: 0; opacity: 1; }
+    100% { stroke-dashoffset: 0; opacity: 0; }
+}
+
+@keyframes vesper-hero-area {
+    0%, 7% { clip-path: inset(0 100% 0 0); opacity: 0; }
+    10% { opacity: .75; }
+    35%, 91% { clip-path: inset(0); opacity: 1; }
+    100% { clip-path: inset(0); opacity: 0; }
+}
+
+@keyframes vesper-hero-crosshair {
+    0%, 24%, 100% { opacity: 0; }
+    29%, 92% { opacity: 1; }
+}
+
+@keyframes vesper-hero-point {
+    0%, 25%, 100% { opacity: 0; transform: scale(.6); filter: none; }
+    32% { opacity: 1; transform: scale(1.65); filter: drop-shadow(0 0 5px #dcf782b8); }
+    38%, 94% { opacity: 1; transform: scale(1); filter: none; }
+}
+
+@keyframes vesper-hero-marker {
+    0%, 27%, 100% { opacity: 0; transform: translateY(7px); }
+    35%, 92% { opacity: 1; transform: none; }
+}
+
+@keyframes vesper-hero-allocation {
+    0%, 39%, 100% { transform: scaleX(.001); opacity: 0; }
+    44% { opacity: 1; }
+    55%, 91% { transform: scaleX(1); opacity: 1; }
+    98% { transform: scaleX(1); opacity: 0; }
+}
+
+@keyframes vesper-hero-watchlist {
+    0%, 54%, 93%, 100% { transform: none; filter: none; }
+    68%, 82% { transform: translateY(-11px) scale(1.029); filter: drop-shadow(0 13px 19px #0009); }
+}
+
+@keyframes vesper-hero-alert {
+    0%, 61%, 88%, 100% { filter: none; }
+    70%, 77% { filter: brightness(1.38) drop-shadow(0 0 6px #eea88f56); }
+}

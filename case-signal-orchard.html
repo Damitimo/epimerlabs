@@ -18,6 +18,9 @@
     <link rel="stylesheet" href="css/styles.css?v=42">
     <link rel="stylesheet" href="css/case-studies.css?v=2">
     <link rel="stylesheet" href="css/signal-orchard-motion.css">
+    <link rel="stylesheet" href="css/figma-case-motion.css?v=3">
+    <link rel="stylesheet" href="css/signal-orchard-hero-motion.css">
+    <script src="js/figma-case-motion.js?v=2" defer></script>
     <script src="js/signal-orchard-motion.js" defer></script>
 </head>
 <body class="concept-page concept-signal-orchard">
@@ -43,11 +46,23 @@
                     <span class="concept-kicker">Signal Orchard · Completed design and development project</span>
                     <h1 id="case-title">Keep the thread through every handoff.</h1>
                     <p class="concept-deck">A shared support workspace that carries customer context from the first chat through routing, reply, and follow-up.</p>
-                    <figure>
-                        <a href="images/case-studies/signal-orchard/shift-overview.webp" aria-label="Open shift overview image at full size" class="concept-hero-media">
-                            <img src="images/case-studies/signal-orchard/shift-overview.webp" alt="Signal Orchard overview showing a reply-time warning, attention queue, and channel health" width="1440" height="960" fetchpriority="high" decoding="async">
-                        </a>
-                        <figcaption>Shift overview</figcaption>
+                    <figure class="figma-motion figma-motion--product-hero figma-motion--orchard-hero" id="orchard-product-motion" data-figma-motion data-motion-loop aria-labelledby="orchard-product-motion-title">
+                        <div class="figma-motion-stage product-hero-stage" data-figma-stage aria-hidden="true">
+                            <picture>
+                                <source media="(max-width: 600px)" srcset="images/case-studies/signal-orchard/hero-motion-mobile.svg" width="720" height="864">
+                                <img src="images/case-studies/signal-orchard/hero-motion.svg" alt="" width="1280" height="760" fetchpriority="high" decoding="async">
+                            </picture>
+                        </div>
+                        <figcaption class="figma-motion-caption">
+                            <div>
+                                <strong id="orchard-product-motion-title">From shift priority to the next reply</strong>
+                                <p>The shift overview flags four conversations waiting for a first reply. Mia Tran’s address-change request moves from the queue to the mobile thread, where Nora Ruiz sees the routing history and replies.</p>
+                            </div>
+                            <div class="product-hero-actions">
+                                <button class="figma-motion-control" type="button" data-motion-control hidden>Play</button>
+                                <a href="images/case-studies/signal-orchard/shift-overview.webp">View shift overview</a>
+                            </div>
+                        </figcaption>
                     </figure>
                 </div>
             </header>

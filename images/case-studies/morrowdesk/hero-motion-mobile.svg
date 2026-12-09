@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="864" viewBox="0 0 720 864" role="presentation">
+<defs>
+<linearGradient id="morrowdesk-mobile-ground" x2="1" y2="1"><stop stop-color="#241a36"/><stop offset="1" stop-color="#201931"/></linearGradient>
+<radialGradient id="morrowdesk-mobile-glow"><stop stop-color="#8766b2" stop-opacity=".52"/><stop offset="1" stop-color="#8766b2" stop-opacity="0"/></radialGradient>
+<filter id="morrowdesk-mobile-shadow" x="-25%" y="-25%" width="150%" height="165%"><feDropShadow dx="0" dy="16" stdDeviation="17" flood-color="#0e0917" flood-opacity=".39"/></filter>
+<clipPath id="morrowdesk-mobile-stage"><rect width="720" height="864"/></clipPath>
+</defs>
+<g clip-path="url(#morrowdesk-mobile-stage)">
+<rect width="720" height="864" fill="url(#morrowdesk-mobile-ground)"/>
+<ellipse cx="308" cy="247" rx="511" ry="402" fill="url(#morrowdesk-mobile-glow)"/>
+<rect x="23" y="22" width="674" height="818" rx="29" fill="none" stroke="#e8d7fc" stroke-opacity=".13"/>
+<g transform="translate(46 26) scale(1.04 1.04)">
+<g><g data-layer="1:3" data-layer-name="Morrowdesk wordmark"><rect width="228" height="44" rx="0" fill="none" stroke="none"/>
+<g transform="matrix(1 0 0 1 0 0)"><g data-layer="1:4" data-layer-name="Morrowdesk mark"><rect width="44" height="44" rx="11" fill="#f3d888" stroke="none"/></g></g>
+<g transform="matrix(1 0 0 1 0 0)"><g data-layer="1:5" data-layer-name="Double bend mark"><path d="M9.24 30.36L9.24 16.72L18.48 25.08L25.52 16.72L34.76 25.08L34.76 14.08" fill="none" stroke="#39295b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="matrix(1 0 0 1 57 4)"><g data-layer="1:6" data-layer-name="Morrowdesk"><text fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="27" font-weight="800" letter-spacing="-0.7" text-anchor="start"><tspan x="0" y="27.45">Morrowdesk</tspan></text></g></g></g></g>
+</g>
+<path data-morrow-animate="route" pathLength="1" d="M358 452v22m0 177v22" fill="none" stroke="#d0b785" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+<g transform="translate(46 85) scale(1 1)">
+<g filter="url(#morrowdesk-mobile-shadow)">
+<rect width="628" height="367" rx="16" fill="#fff" stroke="#e8e4eb"/>
+</g>
+<defs><clipPath id="morrowdesk-mobile-doc"><rect width="628" height="367" rx="16"/></clipPath></defs>
+<g clip-path="url(#morrowdesk-mobile-doc)">
+<g transform="translate(0 0) scale(1.208 1.208)">
+<g transform="translate(-571 -219) scale(1 1)">
+<g transform="matrix(1 0 0 1 571 219)"><g data-layer="1:675" data-layer-name="Proposal header"><rect width="520" height="172" rx="4" fill="#39295b" stroke="none"/></g></g>
+<g transform="matrix(1 0 0 1 600 244)"><g data-layer="1:676" data-layer-name="NORTHLINE STUDIO · PROJECT PROPOSAL"><text fill="#dacdea" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="1.25" text-anchor="start"><tspan x="0" y="10">NORTHLINE STUDIO · PROJECT PROPOSAL</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 599 281)"><g data-layer="1:677" data-layer-name="Brand platform"><text fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="37" font-weight="800" letter-spacing="-1.35" text-anchor="start"><tspan x="0" y="37.95">Brand platform</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 600 337)"><g data-layer="1:678" data-layer-name="Prepared for Lumen Goods"><text fill="#f3d888" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="700" letter-spacing="0" text-anchor="start"><tspan x="0" y="15.25">Prepared for Lumen Goods</tspan></text></g></g>
+</g>
+</g>
+</g>
+<g data-morrow-animate="scope">
+<g transform="translate(31 220) scale(1.18 1.18)">
+<g><g data-layer="1:679" data-layer-name="02  /  SCOPE OF WORK"><text fill="#5c46aa" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="1.25" text-anchor="start"><tspan x="0" y="10">02  /  SCOPE OF WORK</tspan></text></g></g>
+</g>
+<g transform="translate(30 242) scale(1.3 1.3)">
+<g><g data-layer="1:680" data-layer-name="A foundation for the next chapter"><text fill="#262039" font-family="Inter,system-ui,sans-serif" font-size="21" font-weight="800" letter-spacing="-0.6" text-anchor="start"><tspan x="0" y="21.35">A foundation for the next chapter</tspan></text></g></g>
+</g>
+</g>
+<g data-morrow-animate="pricing">
+<g transform="translate(31 286) scale(1.22 1.22)">
+<g transform="translate(-600 -737) scale(1 1)">
+<g transform="matrix(1 0 0 1 600 737)"><g data-layer="1:694" data-layer-name="Investment callout"><rect width="462" height="59" rx="7" fill="#fbf1d5" stroke="none"/></g></g>
+<g transform="matrix(1 0 0 1 613 749)"><g data-layer="1:695" data-layer-name="PROJECT INVESTMENT"><text fill="#39295b" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="1.25" text-anchor="start"><tspan x="0" y="10">PROJECT INVESTMENT</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 613 768)"><g data-layer="1:696" data-layer-name="$12,800 USD"><text fill="#262039" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="800" letter-spacing="0" text-anchor="start"><tspan x="0" y="17.45">$12,800 USD</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 909 761)"><g data-layer="1:697" data-layer-name="Two milestones"><text fill="#676277" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="12.2">Two milestones</tspan></text></g></g>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(46 474) scale(1 1)">
+<g data-morrow-animate="settings">
+<g filter="url(#morrowdesk-mobile-shadow)"><rect width="628" height="177" rx="16" fill="#fff" stroke="#e8e4eb"/></g>
+<g transform="translate(25 21) scale(1.55 1.55)">
+<g><g data-layer="1:701" data-layer-name="Send settings"><text fill="#262039" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="800" letter-spacing="-0.35" text-anchor="start"><tspan x="0" y="17.45">Send settings</tspan></text></g></g>
+</g>
+<g transform="translate(26 54) scale(1.15 1.15)">
+<g><g data-layer="1:702" data-layer-name="Delivery and acceptance"><text fill="#676277" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="12.2">Delivery and acceptance</tspan></text></g></g>
+</g>
+<g transform="translate(27 91) scale(1.11 1.11)">
+<g><g data-layer="1:703" data-layer-name="RECIPIENT"><text fill="#827c90" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="1.25" text-anchor="start"><tspan x="0" y="10">RECIPIENT</tspan></text></g></g>
+</g>
+<g transform="translate(26 109) scale(1.25 1.25)">
+<g><g data-layer="1:704" data-layer-name="Nora Patel"><text fill="#262039" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="700" letter-spacing="0" text-anchor="start"><tspan x="0" y="15.25">Nora Patel</tspan></text></g></g>
+</g>
+<g transform="translate(26 136) scale(1.08 1.08)">
+<g><g data-layer="1:705" data-layer-name="nora@lumengoods.example"><text fill="#676277" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.35">nora@lumengoods.example</tspan></text></g></g>
+</g>
+<g data-morrow-toggle="">
+<g transform="translate(291 84) scale(1.2 1.2)">
+<g><g data-layer="1:713" data-layer-name="Require acceptance"><text fill="#262039" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600" letter-spacing="0" text-anchor="start"><tspan x="0" y="12.2">Require acceptance</tspan></text></g></g>
+</g>
+<g transform="translate(543 82) scale(1.2 1.2)">
+<g><g data-layer="1:714" data-layer-name="Require acceptance"><rect width="37" height="20" rx="10" fill="#5c46aa" stroke="none"/></g></g>
+</g>
+<g transform="translate(566 85.6) scale(1.2 1.2)">
+<g><g data-layer="1:715" data-layer-name="Rect"><rect width="14" height="14" rx="7" fill="#ffffff" stroke="none"/></g></g>
+</g>
+</g>
+<g data-morrow-animate="accepted">
+<g transform="translate(289 119) scale(1.156 0.35)">
+<g><g data-layer="1:22" data-layer-name="Proposal accepted"><rect width="270" height="116" rx="13" fill="#554372" stroke="#64547f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+</g>
+<g transform="translate(307 127) scale(0.94 0.94)">
+<g><g data-layer="1:24" data-layer-name="Proposal accepted"><text fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="21" font-weight="800" letter-spacing="-0.55" text-anchor="start"><tspan x="0" y="21.35">Proposal accepted</tspan></text></g></g>
+</g>
+<g transform="translate(570 134) scale(0.86 0.86)">
+<g><g data-layer="1:27" data-layer-name="Ellipse"><ellipse cx="6" cy="6" rx="6" ry="6" fill="#dccbf5" stroke="none"/></g></g>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(46 673) scale(1 1)">
+<g data-morrow-animate="invoice">
+<g filter="url(#morrowdesk-mobile-shadow)"><rect width="628" height="145" rx="16" fill="#fff" stroke="#e8e4eb"/></g>
+<g transform="translate(25 19) scale(1.42 1.42)">
+<g><g data-layer="1:816" data-layer-name="Invoices"><text fill="#262039" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="800" letter-spacing="0" text-anchor="start"><tspan x="0" y="18.3">Invoices</tspan></text></g></g>
+</g>
+<g transform="translate(26 65) scale(1.11 1.11)">
+<g><g data-layer="1:823" data-layer-name="INVOICE"><text fill="#827c90" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="1.25" text-anchor="start"><tspan x="0" y="10">INVOICE</tspan></text></g></g>
+</g>
+<g transform="translate(187 65) scale(1.11 1.11)">
+<g><g data-layer="1:824" data-layer-name="CLIENT"><text fill="#827c90" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="1.25" text-anchor="start"><tspan x="0" y="10">CLIENT</tspan></text></g></g>
+</g>
+<g transform="translate(422 65) scale(1.11 1.11)">
+<g><g data-layer="1:827" data-layer-name="AMOUNT"><text fill="#827c90" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="1.25" text-anchor="start"><tspan x="0" y="10">AMOUNT</tspan></text></g></g>
+</g>
+<g transform="translate(518 65) scale(1.11 1.11)">
+<g><g data-layer="1:828" data-layer-name="STATUS"><text fill="#827c90" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="1.25" text-anchor="start"><tspan x="0" y="10">STATUS</tspan></text></g></g>
+</g>
+<path d="M25 87H603" stroke="#e8e4eb"/>
+<g transform="translate(26 105) scale(1.27 1.27)">
+<g><g data-layer="1:856" data-layer-name="Proposals icon"><path d="M4.5 2.25L10.5 2.25L13.5 5.25L13.5 15.75L4.5 15.75L4.5 2.25M10.5 2.25L10.5 6L13.5 6M6.75 9L11.25 9M6.75 12L11.25 12" fill="none" stroke="#5c46aa" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+</g>
+<g transform="translate(59 105) scale(1.27 1.27)">
+<g><g data-layer="1:857" data-layer-name="INV-0112"><text fill="#262039" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" letter-spacing="0" text-anchor="start"><tspan x="0" y="13.05">INV-0112</tspan></text></g></g>
+</g>
+<g transform="translate(187 97) scale(1.15 1.15)">
+<g><g data-layer="1:858" data-layer-name="LG avatar"><rect width="32" height="32" rx="10" fill="#ede8f8" stroke="none"/>
+<g transform="matrix(1 0 0 1 0 8.5)"><g data-layer="1:859" data-layer-name="LG"><text fill="#5c46aa" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="800" letter-spacing="0" text-anchor="middle"><tspan x="16" y="11.35">LG</tspan></text></g></g></g></g>
+</g>
+<g transform="translate(232 105) scale(1.27 1.27)">
+<g><g data-layer="1:860" data-layer-name="Lumen Goods"><text fill="#262039" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600" letter-spacing="0" text-anchor="start"><tspan x="0" y="13.05">Lumen Goods</tspan></text></g></g>
+</g>
+<g transform="translate(422 105) scale(1.27 1.27)">
+<g><g data-layer="1:863" data-layer-name="$6,400"><text fill="#262039" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" letter-spacing="0" text-anchor="start"><tspan x="0" y="13.05">$6,400</tspan></text></g></g>
+</g>
+<g data-morrow-animate="invoice-status">
+<g transform="translate(518 101) scale(1.16 1.16)">
+<g><g data-layer="1:864" data-layer-name="Sent badge"><rect width="77" height="24" rx="12" fill="#ede8f8" stroke="none"/>
+<g transform="matrix(1 0 0 1 9 9)"><g data-layer="1:865" data-layer-name="Ellipse"><ellipse cx="3" cy="3" rx="3" ry="3" fill="#5c46aa" stroke="none"/></g></g>
+<g transform="matrix(1 0 0 1 20 4)"><g data-layer="1:866" data-layer-name="Sent"><text fill="#5c46aa" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.35">Sent</tspan></text></g></g></g></g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</svg>

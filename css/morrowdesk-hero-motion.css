@@ -1,0 +1,85 @@
+.figma-motion--morrowdesk-hero {
+    --morrowdesk-loop: 8.2s;
+    --morrowdesk-settings-enter: translate(42px, 10px);
+    --morrowdesk-invoice-enter: translate(52px, 13px);
+}
+
+@media (max-width: 600px) {
+    .figma-motion--morrowdesk-hero {
+        --morrowdesk-settings-enter: translateY(25px);
+        --morrowdesk-invoice-enter: translateY(34px);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .figma-motion--morrowdesk-hero [data-motion-active] [data-morrow-animate] {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: var(--morrowdesk-animation) var(--morrowdesk-loop) cubic-bezier(.21, .69, .32, 1) infinite;
+    }
+
+    .figma-motion--morrowdesk-hero [data-morrow-animate="scope"] { --morrowdesk-animation: morrowdesk-unfold-scope; }
+    .figma-motion--morrowdesk-hero [data-morrow-animate="pricing"] { --morrowdesk-animation: morrowdesk-pricing; }
+    .figma-motion--morrowdesk-hero [data-morrow-animate="settings"] { --morrowdesk-animation: morrowdesk-settings; }
+    .figma-motion--morrowdesk-hero [data-morrow-animate="accepted"] { --morrowdesk-animation: morrowdesk-accepted; }
+    .figma-motion--morrowdesk-hero [data-morrow-animate="invoice"] { --morrowdesk-animation: morrowdesk-invoice; }
+    .figma-motion--morrowdesk-hero [data-morrow-animate="invoice-status"] { --morrowdesk-animation: morrowdesk-invoice-status; }
+
+    .figma-motion--morrowdesk-hero [data-motion-active] [data-morrow-animate="route"] {
+        stroke-dasharray: 1;
+        animation: morrowdesk-connect var(--morrowdesk-loop) ease-out infinite;
+    }
+
+    .figma-motion--morrowdesk-hero [data-motion-active] [data-morrow-toggle] [data-layer="1:714"] rect {
+        animation: morrowdesk-track var(--morrowdesk-loop) ease-in-out infinite;
+    }
+
+    .figma-motion--morrowdesk-hero [data-motion-active] [data-morrow-toggle] [data-layer="1:715"] {
+        animation: morrowdesk-switch var(--morrowdesk-loop) cubic-bezier(.18, .95, .3, 1) infinite;
+    }
+
+    @keyframes morrowdesk-unfold-scope {
+        0%, 5%, 100% { opacity: 0; transform: translateY(14px); }
+        21%, 91% { opacity: 1; transform: none; }
+    }
+
+    @keyframes morrowdesk-pricing {
+        0%, 14%, 100% { opacity: 0; transform: translateY(9px) scale(.97); }
+        30%, 91% { opacity: 1; transform: none; }
+    }
+
+    @keyframes morrowdesk-settings {
+        0%, 25%, 100% { opacity: 0; transform: var(--morrowdesk-settings-enter); }
+        41%, 91% { opacity: 1; transform: none; }
+    }
+
+    @keyframes morrowdesk-track {
+        0%, 43%, 100% { fill: #dcd5e7; }
+        50%, 93% { fill: #5c46aa; }
+    }
+
+    @keyframes morrowdesk-switch {
+        0%, 43%, 100% { transform: translateX(-16px); }
+        50%, 93% { transform: none; }
+    }
+
+    @keyframes morrowdesk-accepted {
+        0%, 48%, 100% { opacity: 0; transform: scale(.97); }
+        59%, 91% { opacity: 1; transform: none; }
+    }
+
+    @keyframes morrowdesk-connect {
+        0%, 57%, 100% { opacity: 0; stroke-dashoffset: 1; }
+        72%, 91% { opacity: 1; stroke-dashoffset: 0; }
+    }
+
+    @keyframes morrowdesk-invoice {
+        0%, 63%, 100% { opacity: 0; transform: var(--morrowdesk-invoice-enter); }
+        78%, 91% { opacity: 1; transform: none; }
+    }
+
+    @keyframes morrowdesk-invoice-status {
+        0%, 72%, 100% { opacity: 0; transform: translateY(5px) scale(.88); }
+        82%, 91% { opacity: 1; transform: none; }
+    }
+}

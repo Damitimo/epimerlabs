@@ -80,3 +80,31 @@
 }
 
 .figma-motion-control[hidden] { display: none; }
+
+.product-hero-stage {
+    aspect-ratio: 1280 / 760;
+    border-color: rgb(255 255 255 / 18%);
+    border-radius: var(--radius-lg);
+}
+
+.figma-motion--product-hero .figma-motion-caption strong { color: var(--white); }
+.figma-motion--product-hero .figma-motion-caption p { color: var(--concept-bg); }
+
+.figma-motion--product-hero .product-hero-actions {
+    display: flex;
+    flex: 0 1 auto;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1rem;
+}
+
+.product-hero-actions a {
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+}
+
+.product-hero-actions .figma-motion-control:focus-visible { outline-color: var(--white); }
+
+@media (max-width: 600px) {
+    .product-hero-stage { aspect-ratio: 720 / 864; }
+}

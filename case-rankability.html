@@ -17,9 +17,10 @@
     <link rel="manifest" href="site.webmanifest">
     <link rel="stylesheet" href="css/styles.css?v=42">
     <link rel="stylesheet" href="css/case-studies.css?v=2">
-    <link rel="stylesheet" href="css/figma-case-motion.css">
+    <link rel="stylesheet" href="css/figma-case-motion.css?v=3">
     <link rel="stylesheet" href="css/rankability-layer-motion.css">
-    <script src="js/figma-case-motion.js" defer></script>
+    <link rel="stylesheet" href="css/rankability-hero-motion.css">
+    <script src="js/figma-case-motion.js?v=2" defer></script>
 </head>
 <body class="concept-page concept-rankability">
     <nav class="navbar navbar-dark">
@@ -44,11 +45,23 @@
                     <span class="concept-kicker">Rankability · Completed design and development project</span>
                     <h1 id="case-title">From search signal to publishable work.</h1>
                     <p class="concept-deck">An independent redesign of Rankability that carries search evidence from the first keyword shortlist through editorial review and content updates.</p>
-                    <figure>
-                        <a href="images/case-studies/rankability/keyword-research.webp" aria-label="Open keyword research image at full size" class="concept-hero-media">
-                            <img src="images/case-studies/rankability/keyword-research.webp" alt="Rankability keyword results with estimated volume, difficulty, intent, demand, and a shortlist" width="1440" height="960" fetchpriority="high" decoding="async">
-                        </a>
-                        <figcaption>Keyword research</figcaption>
+                    <figure class="figma-motion figma-motion--product-hero figma-motion--rankability-hero" id="rankability-product-motion" data-figma-motion data-motion-loop aria-labelledby="rankability-product-motion-title">
+                        <div class="figma-motion-stage product-hero-stage" data-figma-stage aria-hidden="true">
+                            <picture>
+                                <source media="(max-width: 600px)" srcset="images/case-studies/rankability/hero-motion-mobile.svg" width="720" height="864">
+                                <img src="images/case-studies/rankability/hero-motion.svg" alt="" width="1280" height="760" fetchpriority="high" decoding="async">
+                            </picture>
+                        </div>
+                        <figcaption class="figma-motion-caption">
+                            <div>
+                                <strong id="rankability-product-motion-title">From search to shortlist</strong>
+                                <p>A search for carry-on backpacks reveals demand trends. Three results move into the shortlist, with the lead term marked as primary.</p>
+                            </div>
+                            <div class="product-hero-actions">
+                                <button class="figma-motion-control" type="button" data-motion-control hidden>Play</button>
+                                <a href="images/case-studies/rankability/keyword-research.webp">View keyword research</a>
+                            </div>
+                        </figcaption>
                     </figure>
                 </div>
             </header>

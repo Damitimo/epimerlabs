@@ -1,0 +1,142 @@
+.figma-motion--rankability-hero {
+    --rank-cycle: 8.6s;
+    --rank-query-entry: translate(97px, 60px) scale(0.70);
+    --rank-results-entry: translate(132px, 35px) scale(0.84);
+    --rank-shortlist-entry: translate(-32px, 16px) scale(0.81);
+}
+
+@media (max-width: 600px) {
+    .figma-motion--rankability-hero {
+        --rank-query-entry: translate(13px, 19px) scale(0.68);
+        --rank-results-entry: translate(17px, -39px) scale(0.69);
+        --rank-shortlist-entry: translate(56px, -123px) scale(0.76);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .figma-motion--rankability-hero [data-motion-active] :is([data-rank-panel], [data-rank-motion], [data-rank-origin]) {
+        animation: var(--rank-animation) var(--rank-cycle) cubic-bezier(0.25, 0.7, 0.25, 1) infinite;
+    }
+
+    [data-rank-panel="query"] { --rank-animation: rank-open-search; }
+    [data-rank-panel="results"] { --rank-animation: rank-open-results; }
+    [data-rank-panel="shortlist"] { --rank-animation: rank-open-shortlist; }
+    [data-rank-origin] { --rank-animation: rank-dim-backdrop; }
+
+    [data-rank-motion="search-phrase"] { --rank-animation: rank-reveal-query; }
+    [data-rank-motion="run-search"] { --rank-animation: rank-search-command; }
+    [data-rank-motion="check-0"] { --rank-animation: rank-check-first; }
+    [data-rank-motion="check-1"] { --rank-animation: rank-check-second; }
+    [data-rank-motion="check-2"] { --rank-animation: rank-check-third; }
+    [data-rank-motion="term-0"] { --rank-animation: rank-retain-first; }
+    [data-rank-motion="term-1"] { --rank-animation: rank-retain-second; }
+    [data-rank-motion="term-2"] { --rank-animation: rank-retain-third; }
+    [data-rank-motion="count-0"] { --rank-animation: rank-count-one; }
+    [data-rank-motion="count-1"] { --rank-animation: rank-count-two; }
+    [data-rank-motion="count-final"] { --rank-animation: rank-retain-third; }
+    [data-rank-motion="flight-0"] { --rank-animation: rank-fly-first; }
+    [data-rank-motion="flight-1"] { --rank-animation: rank-fly-second; }
+    [data-rank-motion="flight-2"] { --rank-animation: rank-fly-third; }
+
+    .figma-motion--rankability-hero [data-motion-active] [data-rank-motion="sparkline"] path {
+        stroke-dasharray: 108;
+        animation: rank-draw-trend var(--rank-cycle) ease-out infinite;
+    }
+
+    @keyframes rank-open-search {
+        0%, 100% { opacity: 0; transform: var(--rank-query-entry); }
+        10%, 93% { opacity: 1; transform: none; }
+    }
+
+    @keyframes rank-open-results {
+        0%, 21%, 100% { opacity: 0; transform: var(--rank-results-entry); }
+        35%, 93% { opacity: 1; transform: none; }
+    }
+
+    @keyframes rank-open-shortlist {
+        0%, 41%, 100% { opacity: 0; transform: var(--rank-shortlist-entry); }
+        51%, 93% { opacity: 1; transform: none; }
+    }
+
+    @keyframes rank-dim-backdrop {
+        0%, 100% { opacity: 1; }
+        34%, 91% { opacity: 0.21; }
+    }
+
+    @keyframes rank-reveal-query {
+        0%, 6% { opacity: 0; clip-path: inset(0 100% 0 0) fill-box; }
+        19%, 100% { opacity: 1; clip-path: inset(0) fill-box; }
+    }
+
+    @keyframes rank-search-command {
+        0%, 17%, 25%, 100% { filter: none; }
+        20% { filter: brightness(0.84); }
+        22% { filter: brightness(1.12); }
+    }
+
+    @keyframes rank-draw-trend {
+        0%, 29% { stroke-dashoffset: 108; }
+        44%, 100% { stroke-dashoffset: 0; }
+    }
+
+    @keyframes rank-check-first {
+        0%, 41% { opacity: 0; }
+        45%, 100% { opacity: 1; }
+    }
+
+    @keyframes rank-check-second {
+        0%, 50% { opacity: 0; }
+        54%, 100% { opacity: 1; }
+    }
+
+    @keyframes rank-check-third {
+        0%, 59% { opacity: 0; }
+        63%, 100% { opacity: 1; }
+    }
+
+    @keyframes rank-fly-first {
+        0%, 44% { opacity: 0; transform: none; }
+        46% { opacity: 1; transform: none; }
+        51% { opacity: 0.9; transform: translate(var(--flight-x), var(--flight-y)); }
+        53%, 100% { opacity: 0; transform: translate(var(--flight-x), var(--flight-y)); }
+    }
+
+    @keyframes rank-fly-second {
+        0%, 53% { opacity: 0; transform: none; }
+        55% { opacity: 1; transform: none; }
+        60% { opacity: 0.9; transform: translate(var(--flight-x), var(--flight-y)); }
+        62%, 100% { opacity: 0; transform: translate(var(--flight-x), var(--flight-y)); }
+    }
+
+    @keyframes rank-fly-third {
+        0%, 62% { opacity: 0; transform: none; }
+        64% { opacity: 1; transform: none; }
+        69% { opacity: 0.9; transform: translate(var(--flight-x), var(--flight-y)); }
+        71%, 100% { opacity: 0; transform: translate(var(--flight-x), var(--flight-y)); }
+    }
+
+    @keyframes rank-retain-first {
+        0%, 51% { opacity: 0; }
+        54%, 100% { opacity: 1; }
+    }
+
+    @keyframes rank-retain-second {
+        0%, 60% { opacity: 0; }
+        63%, 100% { opacity: 1; }
+    }
+
+    @keyframes rank-retain-third {
+        0%, 69% { opacity: 0; }
+        72%, 100% { opacity: 1; }
+    }
+
+    @keyframes rank-count-one {
+        0%, 52%, 62%, 100% { opacity: 0; }
+        54%, 60% { opacity: 1; }
+    }
+
+    @keyframes rank-count-two {
+        0%, 61%, 71%, 100% { opacity: 0; }
+        63%, 69% { opacity: 1; }
+    }
+}

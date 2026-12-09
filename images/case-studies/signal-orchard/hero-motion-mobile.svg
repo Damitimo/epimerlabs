@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="864" viewBox="0 0 720 864" aria-hidden="true" focusable="false">
+
+    <defs>
+        <linearGradient id="orchard-m-shade" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
+            <stop stop-color="#251d2a"/><stop offset="1" stop-color="#19141f"/>
+        </linearGradient>
+        <radialGradient id="orchard-m-glow" cx=".87" cy=".54" r=".58">
+            <stop stop-color="#74475c" stop-opacity=".68"/><stop offset="1" stop-color="#382638" stop-opacity="0"/>
+        </radialGradient>
+        <filter id="orchard-m-raised" x="-.12" y="-.55" width="1.24" height="2.1" color-interpolation-filters="sRGB">
+            <feDropShadow dx="0" dy="7" stdDeviation="9" flood-color="#211722" flood-opacity=".35"/>
+        </filter>
+        <filter id="orchard-m-device" x="-.2" y="-.12" width="1.4" height="1.29" color-interpolation-filters="sRGB">
+            <feDropShadow dx="0" dy="9" stdDeviation="14" flood-color="#0f0a12" flood-opacity=".54"/>
+        </filter>
+    </defs>
+    <rect width="720" height="864" fill="url(#orchard-m-shade)"/>
+    <rect width="720" height="864" fill="url(#orchard-m-glow)"/>
+    <g><circle cx="523" cy="588" r="162" stroke="#a0758e" stroke-opacity="0.28" fill="none"/>
+<circle cx="523" cy="588" r="221" stroke="#a0758e" stroke-opacity="0.257" fill="none"/>
+<circle cx="523" cy="588" r="280" stroke="#a0758e" stroke-opacity="0.23400000000000004" fill="none"/>
+<circle cx="523" cy="588" r="339" stroke="#a0758e" stroke-opacity="0.21100000000000002" fill="none"/>
+<circle cx="523" cy="588" r="398" stroke="#a0758e" stroke-opacity="0.18800000000000003" fill="none"/>
+<circle cx="523" cy="588" r="457" stroke="#a0758e" stroke-opacity="0.16500000000000004" fill="none"/></g>
+    <g transform="translate(38 21) scale(0.97)"><g transform="translate(0 0) scale(1)"><g><g data-layer="1:725" data-layer-name="Orchard mark / tile"><rect width="28" height="28" rx="8" fill="#f5aa75" stroke="none"/></g></g></g>
+<g transform="translate(4.480003356933594 4.479999542236328) scale(1)"><g><g data-layer="1:726" data-layer-name="Orchard mark / branching stem"><path d="M10 18L10 9M10 12C5 12 3 9 3 5C7 5 10 8 10 12M10 9C10 4 13 2 17 2C17 6 14 9 10 9" fill="none" stroke="#271f2c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g></g></g>
+<g transform="translate(39 3) scale(1)"><g><g data-layer="1:727" data-layer-name="Signal Orchard"><text fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="16" font-weight="800" letter-spacing="-0.45" text-anchor="start"><tspan x="0" y="15.6">Signal Orchard</tspan></text></g></g></g></g>
+    <path d="M 209 34 H 682" stroke="#684e61" stroke-opacity=".63"/>
+    <g transform="translate(38 72) scale(0.561)">
+        <g data-orchard-priority="" filter="url(#orchard-m-raised)">
+            <g><g data-layer="1:102" data-layer-name="Shift brief"><rect width="1147" height="158" rx="16" fill="#fae1c7" stroke="#fae1c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="matrix(1 0 0 1 790 0)"><g data-layer="1:103" data-layer-name="Shift brief / rings" data-orchard-rings=""><rect width="357" height="158" rx="0" fill="none" stroke="none"/>
+<defs><clipPath id="orchard-m-priority-clip-1"><rect width="357" height="158" rx="0"/></clipPath></defs>
+<g clip-path="url(#orchard-m-priority-clip-1)">
+<g transform="matrix(1 0 0 1 137.5 80.5)"><g data-layer="1:104" data-layer-name="Decorative ring"><ellipse cx="67.5" cy="67.5" rx="67.5" ry="67.5" fill="none" stroke="#ebc49f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="matrix(1 0 0 1 110 53)"><g data-layer="1:105" data-layer-name="Decorative ring"><ellipse cx="95" cy="95" rx="95" ry="95" fill="none" stroke="#ebc49f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="matrix(1 0 0 1 82.5 25.5)"><g data-layer="1:106" data-layer-name="Decorative ring"><ellipse cx="122.5" cy="122.5" rx="122.5" ry="122.5" fill="none" stroke="#ebc49f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="matrix(1 0 0 1 55 -2)"><g data-layer="1:107" data-layer-name="Decorative ring"><ellipse cx="150" cy="150" rx="150" ry="150" fill="none" stroke="#ebc49f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="matrix(1 0 0 1 27.5 -29.5)"><g data-layer="1:108" data-layer-name="Decorative ring"><ellipse cx="177.5" cy="177.5" rx="177.5" ry="177.5" fill="none" stroke="#ebc49f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="matrix(1 0 0 1 234 30)"><g data-layer="1:109" data-layer-name="Ellipse"><ellipse cx="5" cy="5" rx="5" ry="5" fill="#a54828" stroke="none"/></g></g>
+</g></g></g>
+<g transform="matrix(1 0 0 1 23 21)"><g data-layer="1:110" data-layer-name="SHIFT PRIORITY"><text fill="#a54828" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="1.3" text-anchor="start"><tspan x="0" y="10">SHIFT PRIORITY</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 23 46)"><g data-layer="1:111" data-layer-name="4 conversations need a first reply."><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="27" font-weight="800" letter-spacing="-0.7" text-anchor="start"><tspan x="0" y="25.95">4 conversations need a first reply.</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 24 88)"><g data-layer="1:112" data-layer-name="Two are approaching the 20-minute response target."><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="12.55">Two are approaching the 20-minute response target.</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 25 119)"><g data-layer="1:113" data-layer-name="Icon / arrow"><path d="M4 10L16 10M11 5L16 10L11 15" fill="none" stroke="#a54828" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="matrix(1 0 0 1 49 119)"><g data-layer="1:114" data-layer-name="Review waiting conversations"><text fill="#a54828" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Review waiting conversations</tspan></text></g></g></g></g>
+            <rect x=".5" y=".5" width="1146" height="157" rx="16" fill="none" stroke="#f7bb8e" opacity=".7"/>
+        </g>
+    </g>
+    <rect x="37.5" y="181.5" width="645" height="118" rx="12" fill="#fffaf6" stroke="#72596d"/>
+    <defs><clipPath id="orchard-m-queue-clip"><rect x="38" y="182" width="644" height="112" rx="11"/></clipPath></defs>
+    <g clip-path="url(#orchard-m-queue-clip)">
+        <g transform="translate(38 182) scale(0.8)"><g><g data-layer="1:148" data-layer-name="Attention queue"><rect width="806" height="383" rx="16" fill="#ffffff" stroke="#e7dfd5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="matrix(1 0 0 1 20 18)"><g data-layer="1:149" data-layer-name="Attention queue"><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="19" font-weight="800" letter-spacing="0" text-anchor="start"><tspan x="0" y="18.65">Attention queue</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 625 21)"><g data-layer="1:150" data-layer-name="View full inbox"><text fill="#a54828" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">View full inbox</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 730 18)"><g data-layer="1:151" data-layer-name="Icon / arrow"><path d="M4 10L16 10M11 5L16 10L11 15" fill="none" stroke="#a54828" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="matrix(1 0 0 1 14 58)"><g data-layer="1:152" data-layer-name="Rect"><rect width="778" height="31" rx="6" fill="#f8f6f1" stroke="none"/></g></g>
+<g transform="matrix(1 0 0 1 25 69)"><g data-layer="1:153" data-layer-name="CONVERSATION"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="1.3" text-anchor="start"><tspan x="0" y="10">CONVERSATION</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 400 69)"><g data-layer="1:154" data-layer-name="CHANNEL"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="1.3" text-anchor="start"><tspan x="0" y="10">CHANNEL</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 502 69)"><g data-layer="1:155" data-layer-name="STATE"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="1.3" text-anchor="start"><tspan x="0" y="10">STATE</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 589 69)"><g data-layer="1:156" data-layer-name="OWNER"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="1.3" text-anchor="start"><tspan x="0" y="10">OWNER</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 724 69)"><g data-layer="1:157" data-layer-name="AGE"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="1.3" text-anchor="start"><tspan x="0" y="10">AGE</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 23 103)"><g data-layer="1:158" data-layer-name="Avatar / Mia Tran" opacity="0.46"><ellipse cx="16" cy="16" rx="16" ry="16" fill="#fae1c7" stroke="none"/></g></g>
+<g transform="matrix(1 0 0 1 23 112)"><g data-layer="1:159" data-layer-name="MT" opacity="0.46"><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700" letter-spacing="0" text-anchor="middle"><tspan x="16" y="10.85">MT</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 66 102)"><g data-layer="1:160" data-layer-name="Change the shipping address" opacity="0.46"><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" letter-spacing="0" text-anchor="start"><tspan x="0" y="12.55">Change the shipping address</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 66 122)"><g data-layer="1:161" data-layer-name="Mia Tran" opacity="0.46"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="10.85">Mia Tran</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 400 111)"><g data-layer="1:162" data-layer-name="Live chat" opacity="0.46"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Live chat</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 500 106)"><g data-layer="1:163" data-layer-name="Badge / Waiting" opacity="0.46"><rect width="61" height="25" rx="12.5" fill="#fae1c7" stroke="none"/></g></g>
+<g transform="matrix(1 0 0 1 500 112)"><g data-layer="1:164" data-layer-name="Waiting" opacity="0.46"><text fill="#a54828" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="0" text-anchor="middle"><tspan x="30.5" y="10">Waiting</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 589 111)"><g data-layer="1:165" data-layer-name="Unassigned" opacity="0.46"><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Unassigned</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 724 111)"><g data-layer="1:166" data-layer-name="2 min" opacity="0.46"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">2 min</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 20 148)"><g data-layer="1:167" data-layer-name="Line"><line x1="0" y1="0" x2="765" y2="0" fill="none" stroke="#e7dfd5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="matrix(1 0 0 1 23 157)"><g data-layer="1:168" data-layer-name="Avatar / Rowan Bell"><ellipse cx="16" cy="16" rx="16" ry="16" fill="#ede5f1" stroke="none"/></g></g>
+<g transform="matrix(1 0 0 1 23 166)"><g data-layer="1:169" data-layer-name="RB"><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700" letter-spacing="0" text-anchor="middle"><tspan x="16" y="10.85">RB</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 66 156)"><g data-layer="1:170" data-layer-name="Can we merge two accounts?"><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" letter-spacing="0" text-anchor="start"><tspan x="0" y="12.55">Can we merge two accounts?</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 66 176)"><g data-layer="1:171" data-layer-name="Rowan Bell"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="10.85">Rowan Bell</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 400 165)"><g data-layer="1:172" data-layer-name="Email"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Email</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 500 160)"><g data-layer="1:173" data-layer-name="Badge / Open"><rect width="43" height="25" rx="12.5" fill="#e5f0e5" stroke="none"/></g></g>
+<g transform="matrix(1 0 0 1 500 166)"><g data-layer="1:174" data-layer-name="Open"><text fill="#356448" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="0" text-anchor="middle"><tspan x="21.5" y="10">Open</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 589 165)"><g data-layer="1:175" data-layer-name="Ben N."><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Ben N.</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 724 165)"><g data-layer="1:176" data-layer-name="7 min"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">7 min</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 20 202)"><g data-layer="1:177" data-layer-name="Line"><line x1="0" y1="0" x2="765" y2="0" fill="none" stroke="#e7dfd5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="matrix(1 0 0 1 23 211)"><g data-layer="1:178" data-layer-name="Avatar / Priya Shah"><ellipse cx="16" cy="16" rx="16" ry="16" fill="#e5f0e5" stroke="none"/></g></g>
+<g transform="matrix(1 0 0 1 23 220)"><g data-layer="1:179" data-layer-name="PS"><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700" letter-spacing="0" text-anchor="middle"><tspan x="16" y="10.85">PS</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 66 210)"><g data-layer="1:180" data-layer-name="Invoice for October order"><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" letter-spacing="0" text-anchor="start"><tspan x="0" y="12.55">Invoice for October order</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 66 230)"><g data-layer="1:181" data-layer-name="Priya Shah"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="10.85">Priya Shah</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 400 219)"><g data-layer="1:182" data-layer-name="Email"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Email</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 500 214)"><g data-layer="1:183" data-layer-name="Badge / Open"><rect width="43" height="25" rx="12.5" fill="#e5f0e5" stroke="none"/></g></g>
+<g transform="matrix(1 0 0 1 500 220)"><g data-layer="1:184" data-layer-name="Open"><text fill="#356448" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="0" text-anchor="middle"><tspan x="21.5" y="10">Open</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 589 219)"><g data-layer="1:185" data-layer-name="Nora R."><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Nora R.</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 724 219)"><g data-layer="1:186" data-layer-name="12 min"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">12 min</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 20 256)"><g data-layer="1:187" data-layer-name="Line"><line x1="0" y1="0" x2="765" y2="0" fill="none" stroke="#e7dfd5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="matrix(1 0 0 1 23 265)"><g data-layer="1:188" data-layer-name="Avatar / Elliot Ford"><ellipse cx="16" cy="16" rx="16" ry="16" fill="#f9e7e4" stroke="none"/></g></g>
+<g transform="matrix(1 0 0 1 23 274)"><g data-layer="1:189" data-layer-name="EF"><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700" letter-spacing="0" text-anchor="middle"><tspan x="16" y="10.85">EF</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 66 264)"><g data-layer="1:190" data-layer-name="My return label expired"><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" letter-spacing="0" text-anchor="start"><tspan x="0" y="12.55">My return label expired</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 66 284)"><g data-layer="1:191" data-layer-name="Elliot Ford"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="10.85">Elliot Ford</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 400 273)"><g data-layer="1:192" data-layer-name="Live chat"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Live chat</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 500 268)"><g data-layer="1:193" data-layer-name="Badge / At risk"><rect width="61" height="25" rx="12.5" fill="#f9e7e4" stroke="none"/></g></g>
+<g transform="matrix(1 0 0 1 500 274)"><g data-layer="1:194" data-layer-name="At risk"><text fill="#9b453f" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="0" text-anchor="middle"><tspan x="30.5" y="10">At risk</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 589 273)"><g data-layer="1:195" data-layer-name="Unassigned"><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Unassigned</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 724 273)"><g data-layer="1:196" data-layer-name="18 min"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">18 min</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 20 310)"><g data-layer="1:197" data-layer-name="Line"><line x1="0" y1="0" x2="765" y2="0" fill="none" stroke="#e7dfd5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="matrix(1 0 0 1 23 319)"><g data-layer="1:198" data-layer-name="Avatar / Taye Okafor"><ellipse cx="16" cy="16" rx="16" ry="16" fill="#fae1c7" stroke="none"/></g></g>
+<g transform="matrix(1 0 0 1 23 328)"><g data-layer="1:199" data-layer-name="TO"><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700" letter-spacing="0" text-anchor="middle"><tspan x="16" y="10.85">TO</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 66 318)"><g data-layer="1:200" data-layer-name="Adding a second workspace"><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" letter-spacing="0" text-anchor="start"><tspan x="0" y="12.55">Adding a second workspace</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 66 338)"><g data-layer="1:201" data-layer-name="Taye Okafor"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="10.85">Taye Okafor</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 400 327)"><g data-layer="1:202" data-layer-name="Help center"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Help center</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 500 322)"><g data-layer="1:203" data-layer-name="Badge / Open"><rect width="43" height="25" rx="12.5" fill="#e5f0e5" stroke="none"/></g></g>
+<g transform="matrix(1 0 0 1 500 328)"><g data-layer="1:204" data-layer-name="Open"><text fill="#356448" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="0" text-anchor="middle"><tspan x="21.5" y="10">Open</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 589 327)"><g data-layer="1:205" data-layer-name="Ben N."><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Ben N.</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 724 327)"><g data-layer="1:206" data-layer-name="24 min"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">24 min</tspan></text></g></g></g></g></g>
+    </g>
+    <g fill="none" stroke-linecap="round">
+        <path d="M 634 269 C 698 319 633 542 590 650" stroke="#553850" stroke-width="4.5"/>
+        <path d="M 634 269 C 698 319 633 542 590 650" stroke="#ffbf90" stroke-width="2.5" pathLength="1" data-orchard-signal=""/>
+    </g>
+    <circle cx="590" cy="650" r="6" fill="#ffbf90" stroke="#684356" stroke-width="3"/>
+    <g transform="translate(42 249) scale(0.803)">
+        <g data-orchard-queue="" filter="url(#orchard-m-raised)">
+            <rect x=".5" y=".5" width="790" height="53" rx="12" fill="#fff7f1" stroke="#efac7f"/>
+            <rect x=".5" y="7" width="3" height="40" rx="1.5" fill="#ba5739"/>
+            <g transform="translate(23 9) scale(1)"><g><g data-layer="1:158" data-layer-name="Avatar / Mia Tran"><ellipse cx="16" cy="16" rx="16" ry="16" fill="#fae1c7" stroke="none"/></g></g></g>
+<g transform="translate(23 18) scale(1)"><g><g data-layer="1:159" data-layer-name="MT"><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700" letter-spacing="0" text-anchor="middle"><tspan x="16" y="10.85">MT</tspan></text></g></g></g>
+<g transform="translate(66 8) scale(1)"><g><g data-layer="1:160" data-layer-name="Change the shipping address"><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" letter-spacing="0" text-anchor="start"><tspan x="0" y="12.55">Change the shipping address</tspan></text></g></g></g>
+<g transform="translate(66 28) scale(1)"><g><g data-layer="1:161" data-layer-name="Mia Tran"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="10.85">Mia Tran</tspan></text></g></g></g>
+<g transform="translate(400 17) scale(1)"><g><g data-layer="1:162" data-layer-name="Live chat"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Live chat</tspan></text></g></g></g>
+<g transform="translate(500 12) scale(1)"><g><g data-layer="1:163" data-layer-name="Badge / Waiting"><rect width="61" height="25" rx="12.5" fill="#fae1c7" stroke="none"/></g></g></g>
+<g transform="translate(500 18) scale(1)"><g><g data-layer="1:164" data-layer-name="Waiting"><text fill="#a54828" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="0" text-anchor="middle"><tspan x="30.5" y="10">Waiting</tspan></text></g></g></g>
+<g transform="translate(589 17) scale(1)"><g><g data-layer="1:165" data-layer-name="Unassigned"><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Unassigned</tspan></text></g></g></g>
+<g transform="translate(724 17) scale(1)"><g><g data-layer="1:166" data-layer-name="2 min"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">2 min</tspan></text></g></g></g>
+        </g>
+    </g>
+    <g transform="translate(124 307) scale(1.15)">
+        <g data-orchard-phone="" filter="url(#orchard-m-device)">
+            <defs><clipPath id="orchard-m-phone-crop"><rect width="408" height="463" rx="28"/></clipPath></defs>
+            <g clip-path="url(#orchard-m-phone-crop)"><g><g data-layer="1:822" data-layer-name="Mobile / Conversation"><rect width="408" height="746" rx="32" fill="#423248" stroke="#624e63" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="matrix(1 0 0 1 8 8)"><g data-layer="1:823" data-layer-name="Mobile / Conversation / editable viewport"><rect width="392" height="730" rx="25" fill="#f8f6f1" stroke="none"/>
+<defs><clipPath id="orchard-m-phone-clip-1"><rect width="392" height="730" rx="25"/></clipPath></defs>
+<g clip-path="url(#orchard-m-phone-clip-1)">
+<g transform="matrix(1 0 0 1 24 13)"><g data-layer="1:824" data-layer-name="9:41"><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700" letter-spacing="0" text-anchor="start"><tspan x="0" y="10.85">9:41</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 164 10)"><g data-layer="1:825" data-layer-name="Rect"><rect width="66" height="16" rx="8" fill="#1d1721" stroke="none"/></g></g>
+<g transform="matrix(1 0 0 1 326 13)"><g data-layer="1:826" data-layer-name="•••  ▰"><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700" letter-spacing="0" text-anchor="start"><tspan x="0" y="10.85">•••  ▰</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 18 54)"><g data-layer="1:827" data-layer-name="Icon / back"><path d="M16 10L4 10M9 5L4 10L9 15" fill="none" stroke="#756a75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="matrix(1 0 0 1 50 49)"><g data-layer="1:828" data-layer-name="Avatar / Mia Tran"><ellipse cx="17" cy="17" rx="17" ry="17" fill="#fae1c7" stroke="none"/></g></g>
+<g transform="matrix(1 0 0 1 50 59)"><g data-layer="1:829" data-layer-name="MT"><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700" letter-spacing="0" text-anchor="middle"><tspan x="17" y="10.85">MT</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 95 52)"><g data-layer="1:830" data-layer-name="Mia Tran"><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="800" letter-spacing="0" text-anchor="start"><tspan x="0" y="14.75">Mia Tran</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 95 73)"><g data-layer="1:831" data-layer-name="SO-1048 · Live chat"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="10">SO-1048 · Live chat</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 277 53)"><g data-layer="1:832" data-layer-name="Badge / Waiting"><rect width="70" height="25" rx="12.5" fill="#fae1c7" stroke="none"/></g></g>
+<g transform="matrix(1 0 0 1 277 59)"><g data-layer="1:833" data-layer-name="Waiting"><text fill="#a54828" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="0" text-anchor="middle"><tspan x="35" y="10">Waiting</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 354 56)"><g data-layer="1:834" data-layer-name="Icon / more"><path d="M3 10L5 10M9 10L11 10M15 10L17 10" fill="none" stroke="#756a75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="matrix(1 0 0 1 0 101)"><g data-layer="1:835" data-layer-name="Line"><line x1="0" y1="0" x2="392" y2="0" fill="none" stroke="#e7dfd5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="matrix(1 0 0 1 136 122)"><g data-layer="1:836" data-layer-name="TODAY"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="0" text-anchor="middle"><tspan x="60" y="10">TODAY</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 21 157)"><g data-layer="1:837" data-layer-name="Mia Tran · 2:14 PM"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600" letter-spacing="0" text-anchor="start"><tspan x="0" y="10.85">Mia Tran · 2:14 PM</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 19 178)"><g data-layer="1:838" data-layer-name="Rect"><rect width="301" height="75" rx="11" fill="#ffffff" stroke="#e7dfd5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="matrix(1 0 0 1 31 190)"><g data-layer="1:839" data-layer-name="Hi! I placed order CC-1893 this morning. Can you update the shipping address before it goes out?"><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="12.7">Hi! I placed order CC-1893 this morning. Can</tspan><tspan x="0" y="29.7">you update the shipping address before it goes</tspan><tspan x="0" y="46.7">out?</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 19 276)"><g data-layer="1:840" data-layer-name="Rect" data-orchard-mobile-part="route"><rect width="352" height="43" rx="8" fill="#ede5f1" stroke="none"/></g></g>
+<g transform="matrix(1 0 0 1 31 287)"><g data-layer="1:841" data-layer-name="Icon / route" data-orchard-mobile-part="route"><path d="M5 16L5 8C5 5 7 4 10 4L16 4M13 1L16 4L13 7M5 9C6 12 8 13 11 13L16 13M13 10L16 13L13 16" fill="none" stroke="#675176" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="matrix(1 0 0 1 59 289)"><g data-layer="1:842" data-layer-name="Routed to Order changes · 2:14 PM" data-orchard-mobile-part="route"><text fill="#675176" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700" letter-spacing="0" text-anchor="start"><tspan x="0" y="10.85">Routed to Order changes · 2:14 PM</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 243 341)"><g data-layer="1:843" data-layer-name="Nora Ruiz · 2:16 PM" data-orchard-mobile-part="reply"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600" letter-spacing="0" text-anchor="start"><tspan x="0" y="10.85">Nora Ruiz · 2:16 PM</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 72 363)"><g data-layer="1:844" data-layer-name="Rect" data-orchard-mobile-part="reply"><rect width="300" height="75" rx="11" fill="#322637" stroke="none"/></g></g>
+<g transform="matrix(1 0 0 1 84 375)"><g data-layer="1:845" data-layer-name="I can help, Mia. It hasn’t shipped yet. Could you send the new address, including the postal code?" data-orchard-mobile-part="reply"><text fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="12.7">I can help, Mia. It hasn’t shipped yet. Could you</tspan><tspan x="0" y="29.7">send the new address, including the postal</tspan><tspan x="0" y="46.7">code?</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 21 461)"><g data-layer="1:846" data-layer-name="Mia Tran · 2:18 PM"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600" letter-spacing="0" text-anchor="start"><tspan x="0" y="10.85">Mia Tran · 2:18 PM</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 19 482)"><g data-layer="1:847" data-layer-name="Rect"><rect width="274" height="58" rx="11" fill="#ffffff" stroke="#e7dfd5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="matrix(1 0 0 1 31 493)"><g data-layer="1:848" data-layer-name="Sure! 48 Willow Row, Portland, OR 97214."><text fill="#271f2c" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="12.7">Sure! 48 Willow Row, Portland, OR 97214.</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 16 580)"><g data-layer="1:849" data-layer-name="Mobile reply"><rect width="360" height="116" rx="10" fill="#ffffff" stroke="#e7dfd5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="matrix(1 0 0 1 10 10)"><g data-layer="1:850" data-layer-name="Badge / Reply"><rect width="51" height="25" rx="12.5" fill="#fae1c7" stroke="none"/></g></g>
+<g transform="matrix(1 0 0 1 10 16)"><g data-layer="1:851" data-layer-name="Reply"><text fill="#a54828" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="0" text-anchor="middle"><tspan x="25.5" y="10">Reply</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 68 10)"><g data-layer="1:852" data-layer-name="Badge / Note"><rect width="48" height="25" rx="12.5" fill="#f8f6f1" stroke="none"/></g></g>
+<g transform="matrix(1 0 0 1 68 16)"><g data-layer="1:853" data-layer-name="Note"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="0" text-anchor="middle"><tspan x="24" y="10">Note</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 13 49)"><g data-layer="1:854" data-layer-name="Write your reply…"><text fill="#756a75" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Write your reply…</tspan></text></g></g>
+<g transform="matrix(1 0 0 1 13 82)"><g data-layer="1:855" data-layer-name="Icon / plus"><path d="M4 10L16 10M10 4L10 16" fill="none" stroke="#756a75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="matrix(1 0 0 1 43 82)"><g data-layer="1:856" data-layer-name="Icon / bolt"><path d="M11 2L4 11L9 11L8 18L16 8L11 8L11 2" fill="none" stroke="#756a75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="matrix(1 0 0 1 276 76)"><g data-layer="1:857" data-layer-name="Rect"><rect width="71" height="29" rx="8" fill="#271f2c" stroke="none"/></g></g>
+<g transform="matrix(1 0 0 1 276 83)"><g data-layer="1:858" data-layer-name="Send"><text fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700" letter-spacing="0" text-anchor="middle"><tspan x="35.5" y="10.85">Send</tspan></text></g></g></g></g>
+<g transform="matrix(1 0 0 1 140 714)"><g data-layer="1:859" data-layer-name="Rect"><rect width="112" height="4" rx="2" fill="#271f2c" stroke="none"/></g></g>
+</g></g></g></g></g></g>
+            <rect x=".5" y=".5" width="407" height="462" rx="28" fill="none" stroke="#67526a" stroke-width="2"/>
+        </g>
+    </g>
+
+</svg>
