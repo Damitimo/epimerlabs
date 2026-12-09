@@ -17,9 +17,10 @@
     <link rel="manifest" href="site.webmanifest">
     <link rel="stylesheet" href="css/styles.css?v=42">
     <link rel="stylesheet" href="css/case-studies.css?v=2">
-    <link rel="stylesheet" href="css/figma-case-motion.css">
+    <link rel="stylesheet" href="css/figma-case-motion.css?v=2">
     <link rel="stylesheet" href="css/ledgerpine-layer-motion.css">
-    <script src="js/figma-case-motion.js" defer></script>
+    <link rel="stylesheet" href="css/ledgerpine-hero-motion.css">
+    <script src="js/figma-case-motion.js?v=2" defer></script>
 </head>
 <body class="concept-page concept-ledgerpine">
     <nav class="navbar navbar-dark">
@@ -44,11 +45,23 @@
                     <span class="concept-kicker">Ledgerpine · Completed design and development project</span>
                     <h1 id="case-title">From paperwork to progress.</h1>
                     <p class="concept-deck">A guided lending workflow with reviewable evidence, comparable offers, and a clear next step for borrowers.</p>
-                    <figure>
-                        <a href="images/case-studies/ledgerpine/borrower-overview.webp" aria-label="Open borrower overview image at full size" class="concept-hero-media">
-                            <img src="images/case-studies/ledgerpine/borrower-overview.webp" alt="Ledgerpine borrowing dashboard with a four-stage application tracker and the next required action" width="1440" height="960" fetchpriority="high" decoding="async">
-                        </a>
-                        <figcaption>Borrower overview</figcaption>
+                    <figure class="figma-motion figma-motion--ledgerpine-hero" id="ledgerpine-product-motion" data-figma-motion data-motion-loop aria-labelledby="ledgerpine-product-motion-title">
+                        <div class="figma-motion-stage ledgerpine-hero-stage" data-figma-stage aria-hidden="true">
+                            <picture>
+                                <source media="(max-width: 600px)" srcset="images/case-studies/ledgerpine/hero-motion-mobile.svg" width="720" height="864">
+                                <img src="images/case-studies/ledgerpine/hero-motion.svg" alt="" width="1280" height="760" fetchpriority="high" decoding="async">
+                            </picture>
+                        </div>
+                        <figcaption class="figma-motion-caption">
+                            <div>
+                                <strong id="ledgerpine-product-motion-title">The borrower dashboard in motion</strong>
+                                <p>Application progress, the request for bank statements, and the document verification checklist come forward in sequence.</p>
+                            </div>
+                            <div class="ledgerpine-hero-actions">
+                                <button class="figma-motion-control" type="button" data-motion-control hidden>Play</button>
+                                <a href="images/case-studies/ledgerpine/borrower-overview.webp">View dashboard</a>
+                            </div>
+                        </figcaption>
                     </figure>
                 </div>
             </header>
@@ -157,7 +170,7 @@
                         </div>
                         <div>
                             <dt>Web demo</dt>
-                            <dd>HTML, SVG, CSS keyframes, and vanilla JavaScript on Vercel. The review sequence moves from the flagged document to its note and clarification request.</dd>
+                            <dd>HTML, SVG, CSS keyframes, and vanilla JavaScript on Vercel. The opening animation brings independent Figma layers forward from the borrower dashboard. The review sequence follows a flagged document through its clarification request.</dd>
                         </div>
                         <div>
                             <dt>Reference architecture</dt>

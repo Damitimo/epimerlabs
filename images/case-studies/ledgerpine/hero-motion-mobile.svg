@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="864" viewBox="0 0 720 864" role="presentation">
+  <defs>
+    <linearGradient id="ledgerpine-hero-surface" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#dedced"/>
+      <stop offset="0.54" stop-color="#eeedf7"/>
+      <stop offset="1" stop-color="#f8f6f1"/>
+    </linearGradient>
+    <radialGradient id="ledgerpine-hero-glow" cx=".42" cy=".37" r=".71">
+      <stop offset="0" stop-color="#fff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="ledgerpine-hero-app-window"><rect width="1440" height="960" rx="24"/></clipPath>
+    <filter id="ledgerpine-hero-app-shadow" x="-22%" y="-22%" width="144%" height="156%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="26" stdDeviation="32" flood-color="#252448" flood-opacity=".24"/>
+    </filter>
+    <filter id="ledgerpine-hero-layer-shadow" x="-25%" y="-45%" width="150%" height="207%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="13" stdDeviation="17" flood-color="#242943" flood-opacity=".25"/>
+    </filter>
+  </defs>
+  <rect width="720" height="864" fill="url(#ledgerpine-hero-surface)"/>
+  <rect width="720" height="864" fill="url(#ledgerpine-hero-glow)"/>
+  <g transform="translate(22 55) scale(0.469)" filter="url(#ledgerpine-hero-app-shadow)">
+    <g clip-path="url(#ledgerpine-hero-app-window)">
+<g><g data-layer="1:38" data-layer-name="01 / Borrower overview">
+    <rect width="1440" height="960" rx="0" fill="#f5f4f0" stroke="none"/>
+    <g transform="matrix(1 0 0 1 0 0)"><g data-layer="1:39" data-layer-name="Global navigation">
+      <rect width="1440" height="76" rx="0" fill="#191d34" stroke="none"/>
+      <g transform="matrix(1 0 0 1 63 24)"><g data-layer="1:40" data-layer-name="Ledgerpine logomark"><path d="M0 25.92L15.36 0L19.84 8L9.47 25.92ZM11.78 25.92L22.4 10.24L32 25.92Z" fill="#e4eea1" stroke="none"/></g></g>
+      <g transform="matrix(1 0 0 1 105 21)"><g data-layer="1:41" data-layer-name="Ledgerpine"><text fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="24" font-weight="700" letter-spacing="-0.75" text-anchor="start"><tspan x="0" y="23.4">Ledgerpine</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 355 29)"><g data-layer="1:42" data-layer-name="Overview"><text fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" letter-spacing="0" text-anchor="start"><tspan x="0" y="13.9">Overview</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 355 71)"><g data-layer="1:43" data-layer-name="Rect"><rect width="26" height="3" rx="2" fill="#e4eea1" stroke="none"/></g></g>
+      <g transform="matrix(1 0 0 1 465 29)"><g data-layer="1:44" data-layer-name="Application"><text fill="#afb6cb" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="13.9">Application</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 588 29)"><g data-layer="1:45" data-layer-name="Documents"><text fill="#afb6cb" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="13.9">Documents</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 712 29)"><g data-layer="1:46" data-layer-name="Offers"><text fill="#afb6cb" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="13.9">Offers</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 805 29)"><g data-layer="1:47" data-layer-name="Activity"><text fill="#afb6cb" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="13.9">Activity</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 1208 29)"><g data-layer="1:48" data-layer-name="Alder &amp; Ash"><text fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="12.55">Alder &amp; Ash</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 1330 20)"><g data-layer="1:49" data-layer-name="Profile avatar"><ellipse cx="18" cy="18" rx="18" ry="18" fill="#e9e8fa" stroke="none"/></g></g>
+      <g transform="matrix(1 0 0 1 1330 30)"><g data-layer="1:50" data-layer-name="AM"><text fill="#191d34" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="700" letter-spacing="0" text-anchor="middle"><tspan x="18" y="11.7">AM</tspan></text></g></g>
+    </g></g>
+    <g transform="matrix(1 0 0 1 64 120)"><g data-layer="1:51" data-layer-name="Welcome back, Alex."><text fill="#191d34" font-family="Inter,system-ui,sans-serif" font-size="40" font-weight="700" letter-spacing="-1.5" text-anchor="start"><tspan x="0" y="38.5">Welcome back, Alex.</tspan></text></g></g>
+    <g transform="matrix(1 0 0 1 65 178)"><g data-layer="1:52" data-layer-name="Here’s where financing stands for Alder &amp; Ash Studio."><text fill="#646b80" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="14.75">Here’s where financing stands for Alder &amp; Ash Studio.</tspan></text></g></g>
+    <g transform="matrix(1 0 0 1 64 224)"><g data-layer="1:53" data-hero-origin="progress" opacity=".2" data-layer-name="Application progress">
+      <rect width="858" height="245" rx="18" fill="#191d34" stroke="#191d34" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="matrix(1 0 0 1 28 27)"><g data-layer="1:54" data-layer-name="YOUR ACTIVE APPLICATION"><text fill="#e4eea1" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700" letter-spacing="1.399999976158142" text-anchor="start"><tspan x="0" y="10.85">YOUR ACTIVE APPLICATION</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 701 23)"><g data-layer="1:55" data-layer-name="Rect"><rect width="127" height="26" rx="13" fill="#313755" stroke="none"/></g></g>
+      <g transform="matrix(1 0 0 1 701 28)"><g data-layer="1:56" data-layer-name="IN PROGRESS"><text fill="#f0f1fd" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600" letter-spacing="0" text-anchor="middle"><tspan x="63.5" y="11.7">IN PROGRESS</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 28 61)"><g data-layer="1:57" data-layer-name="Equipment financing"><text fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="33" font-weight="700" letter-spacing="-0.8999999761581421" text-anchor="start"><tspan x="0" y="32.05">Equipment financing</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 28 111)"><g data-layer="1:58" data-layer-name="Application LP-2048  ·  Alder &amp; Ash Studio"><text fill="#c3c8dc" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="13.9">Application LP-2048  ·  Alder &amp; Ash Studio</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 651 105)"><g data-layer="1:59" data-layer-name="$82,000"><text fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="29" font-weight="700" letter-spacing="0" text-anchor="end"><tspan x="176" y="28.15">$82,000</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 28 176)"><g data-layer="1:60" data-layer-name="Rect"><rect width="191" height="5" rx="3" fill="#e4eea1" stroke="none"/></g></g>
+      <g transform="matrix(1 0 0 1 28 193)"><g data-layer="1:61" data-layer-name="Business profile"><text fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Business profile</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 230 176)"><g data-layer="1:62" data-layer-name="Rect"><rect width="191" height="5" rx="3" fill="#e4eea1" stroke="none"/></g></g>
+      <g transform="matrix(1 0 0 1 230 193)"><g data-layer="1:63" data-layer-name="Request"><text fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Request</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 432 176)"><g data-layer="1:64" data-layer-name="Rect"><rect width="191" height="5" rx="3" fill="#535a77" stroke="none"/></g></g>
+      <g transform="matrix(1 0 0 1 432 193)"><g data-layer="1:65" data-layer-name="Documents"><text fill="#c3c8dc" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Documents</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 634 176)"><g data-layer="1:66" data-layer-name="Rect"><rect width="191" height="5" rx="3" fill="#535a77" stroke="none"/></g></g>
+      <g transform="matrix(1 0 0 1 634 193)"><g data-layer="1:67" data-layer-name="Decision"><text fill="#c3c8dc" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Decision</tspan></text></g></g>
+    </g></g>
+    <g transform="matrix(1 0 0 1 946 224)"><g data-layer="1:68" data-hero-origin="action" opacity=".2" data-layer-name="Next required action">
+      <rect width="430" height="245" rx="18" fill="#e9e8fa" stroke="#d8d6f2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="matrix(1 0 0 1 25 27)"><g data-layer="1:69" data-layer-name="NEXT REQUIRED ACTION"><text fill="#48438d" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700" letter-spacing="1.399999976158142" text-anchor="start"><tspan x="0" y="10.85">NEXT REQUIRED ACTION</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 25 61)"><g data-layer="1:70" data-layer-name="Upload bank statements"><text fill="#191d34" font-family="Inter,system-ui,sans-serif" font-size="25" font-weight="700" letter-spacing="-0.5199999809265137" text-anchor="start"><tspan x="0" y="24.25">Upload bank statements</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 25 102)"><g data-layer="1:71" data-layer-name="Add statements for the three most recent months to complete your evidence package."><text fill="#646b80" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="15.4">Add statements for the three most recent months to</tspan><tspan x="0" y="36.4">complete your evidence package.</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 25 174)"><g data-layer="1:72" data-layer-name="Button / Open documents →">
+        <rect width="161" height="42" rx="9" fill="#191d34" stroke="none"/>
+        <g transform="matrix(1 0 0 1 7 12)"><g data-layer="1:73" data-layer-name="Open documents →"><text fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600" letter-spacing="0" text-anchor="middle"><tspan x="73.5" y="12.55">Open documents →</tspan></text></g></g>
+      </g></g>
+    </g></g>
+    <g transform="matrix(1 0 0 1 64 493)"><g data-layer="1:74" data-layer-name="Recent activity">
+      <rect width="858" height="360" rx="18" fill="#ffffff" stroke="#dedfe6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="matrix(1 0 0 1 26 23)"><g data-layer="1:75" data-layer-name="Recent activity"><text fill="#191d34" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="700" letter-spacing="-0.44999998807907104" text-anchor="start"><tspan x="0" y="21.2">Recent activity</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 26 58)"><g data-layer="1:76" data-layer-name="Application LP-2048"><text fill="#646b80" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="12.55">Application LP-2048</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 26 109)"><g data-layer="1:77" data-layer-name="Ellipse"><ellipse cx="17" cy="17" rx="17" ry="17" fill="#e2f1e8" stroke="none"/></g></g>
+      <g transform="matrix(1 0 0 1 35 118)"><g data-layer="1:78" data-layer-name="Icon / check"><path d="M3 8L6.5 11.5L13 4.5" fill="none" stroke="#306651" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+      <g transform="matrix(1 0 0 1 75 107)"><g data-layer="1:79" data-layer-name="Business profile completed"><text fill="#191d34" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0" text-anchor="start"><tspan x="0" y="13.9">Business profile completed</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 75 129)"><g data-layer="1:80" data-layer-name="Nov 26, 9:12 AM"><text fill="#646b80" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Nov 26, 9:12 AM</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 75 160)"><g data-layer="1:81" data-layer-name="Line"><line x1="0" y1="0" x2="755" y2="0" fill="none" stroke="#dedfe6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+      <g transform="matrix(1 0 0 1 26 179)"><g data-layer="1:82" data-layer-name="Ellipse"><ellipse cx="17" cy="17" rx="17" ry="17" fill="#e2f1e8" stroke="none"/></g></g>
+      <g transform="matrix(1 0 0 1 35 188)"><g data-layer="1:83" data-layer-name="Icon / check"><path d="M3 8L6.5 11.5L13 4.5" fill="none" stroke="#306651" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+      <g transform="matrix(1 0 0 1 75 177)"><g data-layer="1:84" data-layer-name="Financing request saved"><text fill="#191d34" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0" text-anchor="start"><tspan x="0" y="13.9">Financing request saved</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 75 199)"><g data-layer="1:85" data-layer-name="Nov 25, 2:44 PM"><text fill="#646b80" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Nov 25, 2:44 PM</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 75 230)"><g data-layer="1:86" data-layer-name="Line"><line x1="0" y1="0" x2="755" y2="0" fill="none" stroke="#dedfe6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+      <g transform="matrix(1 0 0 1 26 249)"><g data-layer="1:87" data-layer-name="Ellipse"><ellipse cx="17" cy="17" rx="17" ry="17" fill="#e2f1e8" stroke="none"/></g></g>
+      <g transform="matrix(1 0 0 1 35 258)"><g data-layer="1:88" data-layer-name="Icon / check"><path d="M3 8L6.5 11.5L13 4.5" fill="none" stroke="#306651" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+      <g transform="matrix(1 0 0 1 75 247)"><g data-layer="1:89" data-layer-name="Workspace created"><text fill="#191d34" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0" text-anchor="start"><tspan x="0" y="13.9">Workspace created</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 75 269)"><g data-layer="1:90" data-layer-name="Nov 22, 11:05 AM"><text fill="#646b80" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Nov 22, 11:05 AM</tspan></text></g></g>
+    </g></g>
+    <g transform="matrix(1 0 0 1 946 493)"><g data-layer="1:91" data-layer-name="Your lending team">
+      <rect width="430" height="360" rx="18" fill="#ffffff" stroke="#dedfe6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="matrix(1 0 0 1 26 23)"><g data-layer="1:92" data-layer-name="Your lending team"><text fill="#191d34" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="700" letter-spacing="-0.44999998807907104" text-anchor="start"><tspan x="0" y="21.2">Your lending team</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 26 58)"><g data-layer="1:93" data-layer-name="One point of contact from application to decision."><text fill="#646b80" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="12.55">One point of contact from application to decision.</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 26 106)"><g data-layer="1:94" data-layer-name="Ellipse"><ellipse cx="26" cy="26" rx="26" ry="26" fill="#e9e8fa" stroke="none"/></g></g>
+      <g transform="matrix(1 0 0 1 26 123)"><g data-layer="1:95" data-layer-name="JB"><text fill="#48438d" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="700" letter-spacing="0" text-anchor="middle"><tspan x="26" y="14.75">JB</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 95 112)"><g data-layer="1:96" data-layer-name="Jordan Bell"><text fill="#191d34" font-family="Inter,system-ui,sans-serif" font-size="16" font-weight="700" letter-spacing="0" text-anchor="start"><tspan x="0" y="15.6">Jordan Bell</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 95 136)"><g data-layer="1:97" data-layer-name="Funding advisor"><text fill="#646b80" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="12.55">Funding advisor</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 26 184)"><g data-layer="1:98" data-layer-name="Line"><line x1="0" y1="0" x2="377" y2="0" fill="none" stroke="#dedfe6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+      <g transform="matrix(1 0 0 1 26 207)"><g data-layer="1:99" data-layer-name="Questions about an upload or an offer?"><text fill="#191d34" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="0" text-anchor="start"><tspan x="0" y="13.9">Questions about an upload or an offer?</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 26 233)"><g data-layer="1:100" data-layer-name="Send a message from your workspace."><text fill="#646b80" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="12.55">Send a message from your workspace.</tspan></text></g></g>
+      <g transform="matrix(1 0 0 1 26 280)"><g data-layer="1:101" data-layer-name="Button / Message advisor">
+        <rect width="142" height="42" rx="9" fill="#ffffff" stroke="#dedfe6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <g transform="matrix(1 0 0 1 7 12)"><g data-layer="1:102" data-layer-name="Message advisor"><text fill="#191d34" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600" letter-spacing="0" text-anchor="middle"><tspan x="64" y="12.55">Message advisor</tspan></text></g></g>
+      </g></g>
+    </g></g>
+    <g transform="matrix(1 0 0 1 64 903)"><g data-layer="1:103" data-layer-name="Line"><line x1="0" y1="0" x2="1312" y2="0" fill="none" stroke="#dedfe6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+    <g transform="matrix(1 0 0 1 65 918)"><g data-layer="1:104" data-layer-name="Icon / lock"><path d="M4 7L12 7L12 14L4 14L4 7M6 7L6 5C6 2 10 2 10 5L10 7M8 10L8 11.5" fill="none" stroke="#646b80" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+    <g transform="matrix(1 0 0 1 88 918)"><g data-layer="1:105" data-layer-name="Ledgerpine  /  Concept data"><text fill="#646b80" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Ledgerpine  /  Concept data</tspan></text></g></g>
+    <g transform="matrix(1 0 0 1 1140 918)"><g data-layer="1:106" data-layer-name="Borrower workspace"><text fill="#646b80" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500" letter-spacing="0" text-anchor="end"><tspan x="236" y="11.7">Borrower workspace</tspan></text></g></g>
+  </g></g>
+    </g>
+    <rect x=".5" y=".5" width="1439" height="959" rx="24" fill="none" stroke="#b9b7cd"/>
+  </g>
+  <g transform="translate(29 126) scale(0.77)">
+    <g data-hero-panel="progress" filter="url(#ledgerpine-hero-layer-shadow)">
+<g><g data-layer="1:53" data-layer-name="Application progress">
+    <rect width="858" height="245" rx="18" fill="#191d34" stroke="#191d34" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="matrix(1 0 0 1 28 27)"><g data-layer="1:54" data-layer-name="YOUR ACTIVE APPLICATION"><text fill="#e4eea1" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700" letter-spacing="1.399999976158142" text-anchor="start"><tspan x="0" y="10.85">YOUR ACTIVE APPLICATION</tspan></text></g></g>
+    <g transform="matrix(1 0 0 1 701 23)"><g data-layer="1:55" data-layer-name="Rect"><rect width="127" height="26" rx="13" fill="#313755" stroke="none"/></g></g>
+    <g transform="matrix(1 0 0 1 701 28)"><g data-layer="1:56" data-layer-name="IN PROGRESS"><text fill="#f0f1fd" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600" letter-spacing="0" text-anchor="middle"><tspan x="63.5" y="11.7">IN PROGRESS</tspan></text></g></g>
+    <g transform="matrix(1 0 0 1 28 61)"><g data-layer="1:57" data-layer-name="Equipment financing"><text fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="33" font-weight="700" letter-spacing="-0.8999999761581421" text-anchor="start"><tspan x="0" y="32.05">Equipment financing</tspan></text></g></g>
+    <g transform="matrix(1 0 0 1 28 111)"><g data-layer="1:58" data-layer-name="Application LP-2048  ·  Alder &amp; Ash Studio"><text fill="#c3c8dc" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="13.9">Application LP-2048  ·  Alder &amp; Ash Studio</tspan></text></g></g>
+    <g transform="matrix(1 0 0 1 651 105)"><g data-layer="1:59" data-layer-name="$82,000"><text fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="29" font-weight="700" letter-spacing="0" text-anchor="end"><tspan x="176" y="28.15">$82,000</tspan></text></g></g>
+    <g transform="matrix(1 0 0 1 28 176)"><g data-layer="1:60" data-hero-detail="first-stage" data-layer-name="Rect"><rect width="191" height="5" rx="3" fill="#e4eea1" stroke="none"/></g></g>
+    <g transform="matrix(1 0 0 1 28 193)"><g data-layer="1:61" data-layer-name="Business profile"><text fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Business profile</tspan></text></g></g>
+    <g transform="matrix(1 0 0 1 230 176)"><g data-layer="1:62" data-hero-detail="second-stage" data-layer-name="Rect"><rect width="191" height="5" rx="3" fill="#e4eea1" stroke="none"/></g></g>
+    <g transform="matrix(1 0 0 1 230 193)"><g data-layer="1:63" data-layer-name="Request"><text fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Request</tspan></text></g></g>
+    <g transform="matrix(1 0 0 1 432 176)"><g data-layer="1:64" data-layer-name="Rect"><rect width="191" height="5" rx="3" fill="#535a77" stroke="none"/></g></g>
+    <g transform="matrix(1 0 0 1 432 193)"><g data-layer="1:65" data-layer-name="Documents"><text fill="#c3c8dc" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Documents</tspan></text></g></g>
+    <g transform="matrix(1 0 0 1 634 176)"><g data-layer="1:66" data-layer-name="Rect"><rect width="191" height="5" rx="3" fill="#535a77" stroke="none"/></g></g>
+    <g transform="matrix(1 0 0 1 634 193)"><g data-layer="1:67" data-layer-name="Decision"><text fill="#c3c8dc" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start"><tspan x="0" y="11.7">Decision</tspan></text></g></g>
+  </g></g>
+    </g>
+  </g>
+  <g transform="translate(321 354) scale(0.83)">
+    <g data-hero-panel="action" filter="url(#ledgerpine-hero-layer-shadow)">
+<g><g data-layer="1:68" data-layer-name="Next required action">
+    <rect width="430" height="245" rx="18" fill="#e9e8fa" stroke="#d8d6f2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="matrix(1 0 0 1 25 27)"><g data-layer="1:69" data-layer-name="NEXT REQUIRED ACTION"><text fill="#48438d" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700" letter-spacing="1.399999976158142" text-anchor="start"><tspan x="0" y="10.85">NEXT REQUIRED ACTION</tspan></text></g></g>
+    <g transform="matrix(1 0 0 1 25 61)"><g data-layer="1:70" data-layer-name="Upload bank statements"><text fill="#191d34" font-family="Inter,system-ui,sans-serif" font-size="25" font-weight="700" letter-spacing="-0.5199999809265137" text-anchor="start"><tspan x="0" y="24.25">Upload bank statements</tspan></text></g></g>
+    <g transform="matrix(1 0 0 1 25 102)"><g data-layer="1:71" data-layer-name="Add statements for the three most recent months to complete your evidence package."><text fill="#646b80" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="15.4">Add statements for the three most recent months to</tspan><tspan x="0" y="36.4">complete your evidence package.</tspan></text></g></g>
+    <g transform="matrix(1 0 0 1 25 174)"><g data-layer="1:72" data-hero-detail="document-action" data-layer-name="Button / Open documents →">
+      <rect width="161" height="42" rx="9" fill="#191d34" stroke="none"/>
+      <g transform="matrix(1 0 0 1 7 12)"><g data-layer="1:73" data-layer-name="Open documents →"><text fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600" letter-spacing="0" text-anchor="middle"><tspan x="73.5" y="12.55">Open documents →</tspan></text></g></g>
+    </g></g>
+  </g></g>
+    </g>
+  </g>
+  <g transform="translate(51 558) scale(0.87)">
+    <g data-hero-panel="verification" filter="url(#ledgerpine-hero-layer-shadow)">
+<g><g data-layer="1:248" data-layer-name="Verification checklist">
+    <rect width="403" height="311" rx="18" fill="#ffffff" stroke="#dedfe6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="matrix(1 0 0 1 26 23)"><g data-layer="1:249" data-layer-name="Evidence progress"><text fill="#191d34" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="700" letter-spacing="-0.44999998807907104" text-anchor="start"><tspan x="0" y="21.2">Evidence progress</tspan></text></g></g>
+    <g transform="matrix(1 0 0 1 26 58)"><g data-layer="1:250" data-hero-detail="verification-summary" data-layer-name="3 of 5 requirements submitted"><text fill="#646b80" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="12.55">3 of 5 requirements submitted</tspan></text></g></g>
+    <g transform="matrix(1 0 0 1 26 93)"><g data-layer="1:251" data-layer-name="Rect"><rect width="350" height="7" rx="4" fill="#e9e8fa" stroke="none"/></g></g>
+    <g transform="matrix(1 0 0 1 26 93)"><g data-layer="1:252" data-hero-detail="verified-progress" data-layer-name="Rect"><rect width="210" height="7" rx="4" fill="#48438d" stroke="none"/></g></g>
+    <g transform="matrix(1 0 0 1 26 128)"><g data-layer="1:253" data-layer-name="Bank statements"><text fill="#191d34" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="700" letter-spacing="0" text-anchor="start"><tspan x="0" y="14.75">Bank statements</tspan></text></g></g>
+    <g transform="matrix(1 0 0 1 26 157)"><g data-layer="1:254" data-layer-name="Upload one PDF for each month. You can replace a file until review starts."><text fill="#646b80" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="400" letter-spacing="0" text-anchor="start"><tspan x="0" y="14.55">Upload one PDF for each month. You can replace a</tspan><tspan x="0" y="34.55">file until review starts.</tspan></text></g></g>
+    <g transform="matrix(1 0 0 1 26 227)"><g data-layer="1:255" data-layer-name="Button / Upload statements">
+      <rect width="149" height="42" rx="9" fill="#ffffff" stroke="#dedfe6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="matrix(1 0 0 1 7 12)"><g data-layer="1:256" data-layer-name="Upload statements"><text fill="#191d34" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600" letter-spacing="0" text-anchor="middle"><tspan x="67.5" y="12.55">Upload statements</tspan></text></g></g>
+    </g></g>
+  </g></g>
+    </g>
+  </g>
+</svg>

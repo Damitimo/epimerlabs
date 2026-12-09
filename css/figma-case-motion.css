@@ -13,8 +13,14 @@
     background: var(--concept-bg);
 }
 
-.figma-motion-stage > :is(img, svg) {
+.figma-motion-stage > :is(img, svg, picture) {
     grid-area: 1 / 1;
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.figma-motion-stage > picture img {
     display: block;
     width: 100%;
     height: auto;
@@ -22,7 +28,7 @@
 
 .figma-motion-stage > svg { visibility: hidden; }
 .figma-motion-stage[data-motion-active] > svg { visibility: visible; }
-.figma-motion-stage[data-motion-active] > img { visibility: hidden; }
+.figma-motion-stage[data-motion-active] > :is(img, picture) { visibility: hidden; }
 
 .figma-motion-caption {
     display: flex;

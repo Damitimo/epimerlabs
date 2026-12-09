@@ -8,9 +8,11 @@
             control: figure.querySelector('[data-motion-control]'),
             label: figure.querySelector('figcaption strong').textContent,
             duration: Number(figure.dataset.motionDuration),
+            loop: figure.hasAttribute('data-motion-loop'),
             played: false,
             attempt: null,
             asset: null,
+            assetSource: null,
             timer: null,
         }];
     }));
@@ -28,14 +30,18 @@
         setControl(demo, demo.played ? 'Replay' : 'Play');
     }
 
-    async function loadDrawing(demo) {
-        const response = await fetch(demo.poster.src);
+    function posterSource(demo) {
+        return demo.poster.currentSrc || demo.poster.src;
+    }
+
+    async function loadDrawing(source) {
+        const response = await fetch(source);
         if (!response.ok) throw new Error('Motion asset is unavailable.');
         const drawing = new DOMParser().parseFromString(await response.text(), 'image/svg+xml').documentElement;
         if (drawing.namespaceURI !== 'http://www.w3.org/2000/svg' || drawing.localName !== 'svg') {
             throw new Error('Motion asset is invalid.');
         }
-        demo.stage.append(document.importNode(drawing, true));
+        return document.importNode(drawing, true);
     }
 
     async function play(demo) {
@@ -48,17 +54,27 @@
         const attempt = {};
         demo.attempt = attempt;
         setControl(demo, 'Stop');
+        const source = posterSource(demo);
+        if (!demo.asset || demo.assetSource !== source) {
+            demo.assetSource = source;
+            demo.asset = loadDrawing(source);
+        }
+        const asset = demo.asset;
         try {
-            demo.asset ??= loadDrawing(demo);
-            await demo.asset;
+            const drawing = await asset;
+            if (demo.attempt !== attempt) return;
+            if (!drawing.isConnected) {
+                demo.stage.querySelector('svg')?.remove();
+                demo.stage.append(drawing);
+            }
         } catch {
-            demo.asset = null;
+            if (demo.asset === asset) demo.asset = null;
             if (demo.attempt === attempt) stop(demo);
             return;
         }
-        if (demo.attempt !== attempt) return;
         demo.played = true;
         demo.stage.setAttribute('data-motion-active', '');
+        if (demo.loop) return;
         demo.timer = setTimeout(() => {
             demo.attempt = null;
             demo.timer = null;
@@ -72,6 +88,12 @@
         demo.control.addEventListener('click', () => {
             if (demo.attempt) stop(demo);
             else play(demo);
+        });
+        demo.poster.addEventListener('load', () => {
+            if (demo.attempt && demo.assetSource !== posterSource(demo)) {
+                stop(demo);
+                play(demo);
+            }
         });
     }
 

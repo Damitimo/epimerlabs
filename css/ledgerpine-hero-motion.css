@@ -1,0 +1,121 @@
+/* Ledgerpine product animation */
+.figma-motion--ledgerpine-hero {
+    --ledgerpine-loop: 7.2s;
+    --progress-approach: translate(176px, 88px) scale(0.86);
+    --action-approach: translate(-125px, -90px) scale(0.82);
+    --verification-approach: translate(38px, -36px) scale(0.86);
+}
+
+.ledgerpine-hero-stage {
+    aspect-ratio: 1280 / 760;
+    border-color: rgb(255 255 255 / 18%);
+    border-radius: var(--radius-lg);
+}
+
+.figma-motion--ledgerpine-hero .figma-motion-caption strong { color: var(--white); }
+.figma-motion--ledgerpine-hero .figma-motion-caption p { color: var(--concept-bg); }
+
+.figma-motion--ledgerpine-hero .ledgerpine-hero-actions {
+    display: flex;
+    flex: 0 1 auto;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1rem;
+}
+
+.ledgerpine-hero-actions a {
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+}
+
+.ledgerpine-hero-actions .figma-motion-control:focus-visible { outline-color: var(--white); }
+
+@media (max-width: 600px) {
+    .figma-motion--ledgerpine-hero {
+        --progress-approach: translate(31px, 44px) scale(0.61);
+        --action-approach: translate(173px, -228px) scale(0.56);
+        --verification-approach: translate(100px, -134px) scale(0.78);
+    }
+
+    .ledgerpine-hero-stage { aspect-ratio: 720 / 864; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .ledgerpine-hero-stage[data-motion-active] [data-hero-panel] {
+        transform-origin: 0 0;
+        animation: var(--ledgerpine-panel-animation) var(--ledgerpine-loop) cubic-bezier(0.26, 0.68, 0.22, 1) infinite;
+    }
+
+    .ledgerpine-hero-stage [data-hero-panel="progress"] { --ledgerpine-panel-animation: ledgerpine-progress-lift; }
+    .ledgerpine-hero-stage [data-hero-panel="action"] { --ledgerpine-panel-animation: ledgerpine-action-lift; }
+    .ledgerpine-hero-stage [data-hero-panel="verification"] { --ledgerpine-panel-animation: ledgerpine-verification-lift; }
+
+    .ledgerpine-hero-stage[data-motion-active] [data-hero-origin] {
+        animation: var(--ledgerpine-origin-animation) var(--ledgerpine-loop) ease-out infinite;
+    }
+
+    .ledgerpine-hero-stage [data-hero-origin="progress"] { --ledgerpine-origin-animation: ledgerpine-progress-origin; }
+    .ledgerpine-hero-stage [data-hero-origin="action"] { --ledgerpine-origin-animation: ledgerpine-action-origin; }
+
+    .ledgerpine-hero-stage[data-motion-active] [data-hero-detail] {
+        transform-box: fill-box;
+        transform-origin: 0 50%;
+        animation: var(--ledgerpine-detail-animation) var(--ledgerpine-loop) ease-out infinite;
+    }
+
+    .ledgerpine-hero-stage [data-hero-detail="first-stage"] { --ledgerpine-detail-animation: ledgerpine-first-stage; }
+    .ledgerpine-hero-stage [data-hero-detail="second-stage"] { --ledgerpine-detail-animation: ledgerpine-second-stage; }
+    .ledgerpine-hero-stage [data-hero-detail="document-action"] { --ledgerpine-detail-animation: ledgerpine-document-action; }
+    .ledgerpine-hero-stage [data-hero-detail="verified-progress"] { --ledgerpine-detail-animation: ledgerpine-verified-progress; }
+    .ledgerpine-hero-stage [data-hero-detail="verification-summary"] { --ledgerpine-detail-animation: ledgerpine-verification-summary; }
+
+    @keyframes ledgerpine-progress-lift {
+        0%, 3%, 100% { opacity: 0; transform: var(--progress-approach); }
+        18%, 88% { opacity: 1; transform: none; }
+    }
+
+    @keyframes ledgerpine-action-lift {
+        0%, 24%, 100% { opacity: 0; transform: var(--action-approach); }
+        40%, 88% { opacity: 1; transform: none; }
+    }
+
+    @keyframes ledgerpine-verification-lift {
+        0%, 44%, 100% { opacity: 0; transform: var(--verification-approach); }
+        61%, 88% { opacity: 1; transform: none; }
+    }
+
+    @keyframes ledgerpine-progress-origin {
+        0%, 6%, 100% { opacity: 1; }
+        19%, 89% { opacity: 0.2; }
+    }
+
+    @keyframes ledgerpine-action-origin {
+        0%, 27%, 100% { opacity: 1; }
+        41%, 89% { opacity: 0.2; }
+    }
+
+    @keyframes ledgerpine-first-stage {
+        0%, 10% { transform: scaleX(0); }
+        23%, 100% { transform: scaleX(1); }
+    }
+
+    @keyframes ledgerpine-second-stage {
+        0%, 15% { transform: scaleX(0); }
+        29%, 100% { transform: scaleX(1); }
+    }
+
+    @keyframes ledgerpine-document-action {
+        0%, 35% { opacity: 0; transform: translateY(12px); }
+        48%, 100% { opacity: 1; transform: none; }
+    }
+
+    @keyframes ledgerpine-verified-progress {
+        0%, 55% { transform: scaleX(0); }
+        72%, 100% { transform: scaleX(1); }
+    }
+
+    @keyframes ledgerpine-verification-summary {
+        0%, 61% { opacity: 0; transform: translateY(8px); }
+        73%, 100% { opacity: 1; transform: none; }
+    }
+}
