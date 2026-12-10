@@ -133,31 +133,19 @@ const animateCounters = () => {
     });
 };
 
-// ---------- Form Validation ----------
-const contactForm = document.querySelector('.contact-form');
+// ---------- Prefill inquiries from service pages ----------
+// Leave validation and submission to the form and the /api/contact redirect.
+const contactForm = document.getElementById('contactForm');
 if (contactForm) {
-    contactForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-
-        let isValid = true;
-        contactForm.querySelectorAll('[required]').forEach(field => {
-            if (!field.value.trim()) {
-                isValid = false;
-                field.style.borderColor = '#ef4444';
-            } else {
-                field.style.borderColor = '';
-            }
-        });
-
-        if (isValid) {
-            const msg = document.createElement('div');
-            msg.className = 'success-message';
-            msg.textContent = 'Thank you! We\'ll be in touch soon.';
-            contactForm.appendChild(msg);
-            contactForm.reset();
-            setTimeout(() => msg.remove(), 5000);
-        }
-    });
+    const service = new URLSearchParams(location.search).get('service');
+    const options = contactForm.querySelectorAll('input[name="services"][data-heading]');
+    const selected = Array.from(options).find(option => option.value === service);
+    if (selected) {
+        selected.checked = true;
+        document.querySelector('.contact-hero .section-label').textContent = selected.closest('label').textContent.trim();
+        document.querySelector('.contact-hero h1').textContent = selected.dataset.heading;
+        document.querySelector('.contact-hero .page-hero-subtitle').textContent = selected.dataset.hint;
+    }
 }
 
 // ---------- Industry Ticker (clone for seamless loop) ----------
